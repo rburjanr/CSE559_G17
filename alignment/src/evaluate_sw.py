@@ -66,14 +66,14 @@ if __name__=="__main__":
     top10=sorted(deg,key=deg.get,reverse=True)[:10]
     rows=[i for i in has if i not in top10]
     r,_=run(SQ,rows,"Set aside 10 most-studied E3s (by #substrates)"); out.append(r)
-    # paralog exclusion: drop neighbors with normalized SW >= tau
+    # similarity-threshold exclusion: drop neighbors with normalized SW >= tau (a sweep, not a paralog call)
     for tau in (0.5,0.3,0.2):
         mask=SQ>=tau
-        r,_=run(SQ,has,f"Exclude close paralogs (norm SW >= {tau})",exclude_mask=mask); out.append(r)
+        r,_=run(SQ,has,f"Exclude highly similar neighbors (norm SW >= {tau})",exclude_mask=mask); out.append(r)
     df=pd.DataFrame(out); df.to_csv("results/sw_evaluation.csv",index=False)
     pd.set_option("display.width",250); pd.set_option("display.max_columns",30)
     cols=["setting","n_queries","prec@1","prec@5","prec@5_null","prec@5_p","prec@10","prec@10_null","hit@5","hit@5_null","class_only_prec","same_class@5"]
     print(df[cols].round(4).to_string(index=False))
-    # how many pairs are 'paralog-like' under each threshold
+    # how many pairs are highly similar under each threshold
     iu=np.triu_indices(len(has),1); sub_s=SQ[np.ix_(has,has)][iu]
     for tau in (0.5,0.3,0.2): print(f"scoreable pairs with norm SW >= {tau}: {(sub_s>=tau).sum()}")
