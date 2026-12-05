@@ -1,0 +1,30 @@
+metric,value
+generated_at,2026-12-05T07:28:49.547329+00:00
+scope,whole-protein
+total_proteins,677
+selected_proteins,677
+proteins_successfully_queried,677
+proteins_with_qualifying_domains,634
+proteins_successfully_queried_with_no_qualifying_domains,43
+failed_or_unresolved_proteins,0
+failed_proteins,0
+unresolved_proteins,0
+not_cached_proteins,0
+not_requested_proteins,0
+pending_proteins,0
+annotation_occurrences,4009
+occurrences_by_source,"{""pfam"": 1447, ""interpro"": 2562}"
+entry_types,"[""domain""]"
+interpro_release,"{""interpro_version"": ""111.0"", ""interpro_minor_version"": ""0""}"
+pfam_release,
+pfam_release_note,Not reported by these API responses; not inferred
+network_requests_this_run,0
+cache_hits_this_run,0
+cache_directory,domains/cache
+cohort_sha256,907f827eeb538d685445560bc003fc5108100cb8574e732716bf26e1bc9874c8
+interrupted,False
+assembled_from,"[""first_pass/"", ""retry_failed_1/""]"
+assembly_note,Previously successful records were preserved. Only the three originally failed accessions were retried. Current-run network/cache counters describe this offline merge; totals below include both annotation passes.
+network_requests_all_annotation_passes,1375
+cache_hits_all_annotation_passes,7
+total_annotation_process_runtime_seconds,6502.92

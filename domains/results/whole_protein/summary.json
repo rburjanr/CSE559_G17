@@ -1,0 +1,139 @@
+{
+  "total_proteins": 677,
+  "matrix_shape": [
+    677,
+    677
+  ],
+  "matrix_dtype": "float64",
+  "representation": "set of observed Pfam domain accessions",
+  "proteins_with_pfam_domains": 602,
+  "proteins_with_zero_pfam_domains": 75,
+  "unique_pfam_ids": 384,
+  "off_diagonal_entries": 457652,
+  "distinct_protein_pairs": 228826,
+  "nonzero_off_diagonal_entries": 25284,
+  "nonzero_distinct_protein_pairs": 12642,
+  "mean_off_diagonal_jaccard": 0.027326273841529976,
+  "median_off_diagonal_jaccard": 0.0,
+  "max_off_diagonal_jaccard": 1.0,
+  "off_diagonal_statistics_population": "all unordered distinct protein pairs, including zeros",
+  "top_pair_tie_breaker": "cohort row i, then cohort row j (i < j)",
+  "empty_domain_policy": {
+    "diagonal": 1.0,
+    "distinct_both_empty": 0.0,
+    "exactly_one_empty": 0.0
+  },
+  "top_10_pairs": [
+    {
+      "gene_a": "ARK2C",
+      "accession_a": "Q6ZSG1",
+      "gene_b": "PEX10",
+      "accession_b": "O60683",
+      "jaccard": 1.0,
+      "shared_pfam_accessions": "PF13639"
+    },
+    {
+      "gene_a": "ARK2C",
+      "accession_a": "Q6ZSG1",
+      "gene_b": "PJA1",
+      "accession_b": "Q8NG27",
+      "jaccard": 1.0,
+      "shared_pfam_accessions": "PF13639"
+    },
+    {
+      "gene_a": "ARK2C",
+      "accession_a": "Q6ZSG1",
+      "gene_b": "PJA2",
+      "accession_b": "O43164",
+      "jaccard": 1.0,
+      "shared_pfam_accessions": "PF13639"
+    },
+    {
+      "gene_a": "ARK2C",
+      "accession_a": "Q6ZSG1",
+      "gene_b": "RAPSN",
+      "accession_b": "Q13702",
+      "jaccard": 1.0,
+      "shared_pfam_accessions": "PF13639"
+    },
+    {
+      "gene_a": "ARK2C",
+      "accession_a": "Q6ZSG1",
+      "gene_b": "RFWD3",
+      "accession_b": "Q6PCD5",
+      "jaccard": 1.0,
+      "shared_pfam_accessions": "PF13639"
+    },
+    {
+      "gene_a": "ARK2C",
+      "accession_a": "Q6ZSG1",
+      "gene_b": "RNF11",
+      "accession_b": "Q9Y3C5",
+      "jaccard": 1.0,
+      "shared_pfam_accessions": "PF13639"
+    },
+    {
+      "gene_a": "ARK2C",
+      "accession_a": "Q6ZSG1",
+      "gene_b": "RNF111",
+      "accession_b": "Q6ZNA4",
+      "jaccard": 1.0,
+      "shared_pfam_accessions": "PF13639"
+    },
+    {
+      "gene_a": "ARK2C",
+      "accession_a": "Q6ZSG1",
+      "gene_b": "RNF115",
+      "accession_b": "Q9Y4L5",
+      "jaccard": 1.0,
+      "shared_pfam_accessions": "PF13639"
+    },
+    {
+      "gene_a": "ARK2C",
+      "accession_a": "Q6ZSG1",
+      "gene_b": "RNF122",
+      "accession_b": "Q9H9V4",
+      "jaccard": 1.0,
+      "shared_pfam_accessions": "PF13639"
+    },
+    {
+      "gene_a": "ARK2C",
+      "accession_a": "Q6ZSG1",
+      "gene_b": "RNF141",
+      "accession_b": "Q8WVD5",
+      "jaccard": 1.0,
+      "shared_pfam_accessions": "PF13639"
+    }
+  ],
+  "interpro_release": {
+    "interpro_version": "111.0",
+    "interpro_minor_version": "0"
+  },
+  "pfam_release": null,
+  "source_entry_types": [
+    "domain"
+  ],
+  "pfam_annotation_occurrences_before_set_deduplication": 1447,
+  "total_pfam_set_memberships": 1349,
+  "inputs": {
+    "cohort": {
+      "path": "domains/data/e3_cohort.csv",
+      "sha256": "907f827eeb538d685445560bc003fc5108100cb8574e732716bf26e1bc9874c8"
+    },
+    "annotations": {
+      "path": "domains/results/full/annotations.csv",
+      "sha256": "0d8ceb7d3b5bedf005721185400ad45e4c10468788e9a0fb4ed5851a01fa9698"
+    },
+    "status": {
+      "path": "domains/results/full/annotation_status.csv",
+      "sha256": "ac4b33ba4d25aafebdc55bfc34db890169f297b54c921d2582600142a14166c6"
+    },
+    "coverage": {
+      "path": "domains/results/full/coverage_summary.json",
+      "sha256": "64a6885a4be72fe37bfd1e78322656aa88bdfe40a37a0d1d7fe2db4cb64d9815"
+    }
+  },
+  "matrix_sha256": "7e57c05a9106aca5c5c37d56774955b49571c93d01f27c5e870e67d4f7b8b1dd",
+  "numpy_version": "2.2.6",
+  "validation_passed": true
+}

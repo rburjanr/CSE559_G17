@@ -1,0 +1,25 @@
+{
+  "roster_rows": 679,
+  "sequence_bearing_rows": 678,
+  "unique_sequence_bearing_accessions": 677,
+  "missing_sequence_rows": [
+    {
+      "roster_row": 39,
+      "gene": "LOC122513141",
+      "accession": "A0A2R8Y4M4"
+    }
+  ],
+  "duplicate_rows_removed": [
+    {
+      "accession": "C9J1S8",
+      "retained_gene": "TRIM49D1",
+      "removed_gene": "TRIM49D2",
+      "retained_roster_row": 246,
+      "removed_roster_row": 247,
+      "identical_sequence": true
+    }
+  ],
+  "input": "alignment/data/E3_substrate_pairs_and_e3_roster.xlsx",
+  "sheet": "E3 roster",
+  "input_sha256": "cb1c8b034d34ba2264b6b85a43b3b9dc86aa39ec4c5b76e7cd2956d1896aa049"
+}

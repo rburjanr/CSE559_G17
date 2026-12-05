@@ -1,0 +1,25 @@
+{
+  "all_checks_passed": true,
+  "checks": {
+    "evaluator_loader_accepts_matrix_and_unique_index": true,
+    "index_order_matches_domain_cohort": true,
+    "all_677_alignment_accessions_covered": true,
+    "all_labeled_e3s_covered": true,
+    "shared_matrix_shapes_match": true,
+    "accession_aligned_values_match_saved_matrix": true,
+    "shared_off_diagonal_scores_finite": true
+  },
+  "loader_source": "evaluation/evaluate.py: read_csv, load_matrix, ACCESSION",
+  "loader_source_sha256": "3cb8679430590eca8b08154f7a44e8467341fb0065932e5d619cdaad7b5a2a77",
+  "method": "Exact loader definitions compiled from the evaluator AST, without plotting imports",
+  "limitation": "Loader/alignment smoke test only; full evaluator CLI and plotting imports not exercised",
+  "matplotlib_available": false,
+  "matrix_accessions": 677,
+  "shared_labeled_accessions": 374,
+  "shared_matrix_shape": [
+    374,
+    374
+  ],
+  "scientific_evaluation_run": false,
+  "permutations_or_bootstraps_run": false
+}

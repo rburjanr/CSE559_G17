@@ -1,0 +1,89 @@
+{
+  "validated_at_utc": "2026-12-05T07:29:17.224741+00:00",
+  "all_checks_passed": true,
+  "checks": {
+    "677_unique_nonempty_cohort_accessions": true,
+    "cohort_order_matches_original_roster": true,
+    "status_rows_cover_cohort_in_order": true,
+    "cohort_checksums_match_original_sequences": true,
+    "all_677_attempted": true,
+    "failed_counts_are_not_zero_domain_counts": true,
+    "no_annotations_for_failed_proteins": true,
+    "per_protein_occurrence_counts_match": true,
+    "zero_domain_status_consistent": true,
+    "qualifying_entries_are_pfam_or_interpro_domains": true,
+    "normalized_rows_report_sequence_match": true,
+    "no_exact_duplicate_annotation_rows": true,
+    "no_duplicate_protein_domain_locations": true,
+    "all_occurrence_and_fragment_coordinates_in_bounds": true,
+    "all_successful_annotation_sequences_match_roster": true,
+    "annotations_exactly_reconstruct_from_raw_cache": true,
+    "single_interpro_release_in_cache": true,
+    "protected_alignment_evaluation_data_prep_files_unchanged": true,
+    "original_pilot_cache_reused_unchanged": true,
+    "coverage_summary_counts_match_exports": true,
+    "previously_successful_cache_untouched": true,
+    "previously_successful_annotations_preserved": true,
+    "previously_successful_statuses_preserved": true,
+    "only_prior_failures_selected_for_retry": true,
+    "all_677_final_statuses_successful": true
+  },
+  "counts": {
+    "total_proteins": 677,
+    "proteins_successfully_queried": 677,
+    "proteins_with_qualifying_domains": 634,
+    "proteins_successfully_queried_with_no_qualifying_domains": 43,
+    "failed_or_unresolved_proteins": 0,
+    "annotation_occurrences": 4009
+  },
+  "occurrences_by_source": {
+    "pfam": 1447,
+    "interpro": 2562
+  },
+  "status_counts": {
+    "success_with_domains": 634,
+    "success_no_domains": 43
+  },
+  "exact_duplicate_annotation_rows": 0,
+  "duplicate_domain_location_rows": 0,
+  "invalid_coordinate_rows": [],
+  "api_sequences_matching_roster": 677,
+  "api_sequence_mismatches": [],
+  "cached_api_proteins_without_sequence": [],
+  "interpro_releases": [
+    {
+      "version": "111.0",
+      "minor": "0",
+      "cached_responses": 1354
+    }
+  ],
+  "failed_or_unresolved_accessions": [],
+  "protected_files_changed": [],
+  "pilot_cache_files_changed": [],
+  "run_attempts": [
+    {
+      "stage": "initial_full_pass",
+      "exit_code": 1,
+      "runtime_seconds": 6494.57,
+      "log": "domains/results/full/run.log",
+      "summary": "domains/results/full/first_pass/coverage_summary.json"
+    },
+    {
+      "stage": "targeted_failed_accessions_retry",
+      "accessions": [
+        "P22681",
+        "Q99728",
+        "Q9ULV8"
+      ],
+      "exit_code": 0,
+      "runtime_seconds": 8.35,
+      "network_requests": 3,
+      "cache_hits": 3,
+      "log": "domains/results/full/retry_failed_1/run.log",
+      "summary": "domains/results/full/retry_failed_1/coverage_summary.json"
+    }
+  ],
+  "continuation_runtime_seconds": 1718.35,
+  "total_annotation_process_runtime_seconds": 6502.92,
+  "previously_successful_cache_files_changed": []
+}

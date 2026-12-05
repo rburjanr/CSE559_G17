@@ -1,0 +1,17 @@
+# Raw per-accession API responses stay local; retain the release pin.
+/cache/*/
+!/cache/release.json
+
+# Python bytecode.
+__pycache__/
+*.pyc
+
+# Pilot outputs and superseded annotation snapshots.
+/results/pilot*/
+/results/full/first_pass/
+/results/full/retry_failed_*/
+
+# Local execution logs and runtime/resume metadata.
+/results/**/run.log
+/results/**/run_metadata.json
+/results/**/resume_metadata.json
