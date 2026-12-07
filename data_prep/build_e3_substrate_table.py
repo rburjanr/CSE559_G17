@@ -2,12 +2,48 @@ import pandas as pd
 from pathlib import Path
 from openpyxl import load_workbook
 
-BASE=Path('/mnt/data')
-RAW=BASE/'UbiBrowser_known_E3_substrate_records_raw.txt(1).crdownload'
-UBINET=BASE/'UbiNet_E3_substrate_archive_2024-09-20.txt(1).crdownload'
-CUR=BASE/'unknown.xlsx'
-OUT=BASE/'e3_substrate_output'
-OUT.mkdir(exist_ok=True)
+# Resolve files relative to this script, not the original author's machine.
+ROOT = Path(__file__).resolve().parents[1]
+BASE = ROOT / 'alignment' / 'data'
+RAW = BASE / 'UbiBrowser_known_E3_substrate_records_raw.txt'
+UBINET = BASE / 'UbiNet_E3_substrate_archive_2024-09-20.txt'
+CUR = BASE / 'E3ome_candidate_gene_curation.xlsx'
+ROSTER = BASE / 'E3_substrate_pairs_and_e3_roster.xlsx'
+OUT = Path(__file__).resolve().parent
+
+# One row per E3 protein; labels indicate documented pair coverage, not true negatives.
+roster = pd.read_excel(ROSTER, sheet_name='E3 roster', dtype=str).fillna('')
+roster = roster.rename(columns={
+    'Gene symbol':'gene_symbol', 'UniProt accession':'accession',
+    'E3-ome class':'e3_class', 'E3-ome role':'e3_role',
+    'Receptor family':'receptor_family', 'Sequence length (aa)':'sequence_length_aa',
+    'Protein sequence':'sequence'
+})
+roster['accession'] = roster['accession'].str.strip()
+if roster['accession'].eq('').any():
+    raise ValueError('E3 roster has missing accessions; review before exporting')
+# Two E3-ome gene rows may map to the same protein accession.
+# Preserve their symbols while exporting one row per unique protein.
+roster = roster.groupby('accession', as_index=False, sort=False).agg(
+    {c: (lambda x: ';'.join(dict.fromkeys(v for v in x if v))) if c == 'gene_symbol'
+         else 'first' for c in roster.columns if c != 'accession'}
+)
+known = pd.read_excel(ROSTER, sheet_name='Known pairs', dtype=str).fillna('')
+known_e3 = set(known['E3-side UniProt accession'].str.strip())
+roster['label_status'] = roster['accession'].map(
+    lambda acc: 'documented_substrate' if acc in known_e3 else 'no_documented_substrate'
+)
+# The mentor workbook does not explicitly identify reference isoforms.
+# Do not infer a canonical isoform from a bare UniProt accession.
+roster['isoform'] = roster['accession'].map(lambda a: a if '-' in a else 'not_specified')
+roster['isoform_status'] = roster['accession'].map(
+    lambda a: 'accession_contains_isoform' if '-' in a else 'not_verified_in_source'
+)
+roster = roster[['accession','gene_symbol','sequence','isoform','isoform_status',
+                 'e3_class','e3_role','receptor_family','sequence_length_aa','label_status']]
+roster.to_csv(OUT / 'e3_dataset.csv', index=False)
+print(f'E3 dataset: {len(roster)} proteins; {roster.label_status.value_counts().to_dict()}')
+
 # Read sources as strings to preserve accessions/PMIDs.
 raw=pd.read_csv(RAW, sep='\t', dtype=str, keep_default_na=False)
 ub=pd.read_csv(UBINET, sep='\t', dtype=str, keep_default_na=False)
