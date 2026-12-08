@@ -1,0 +1,43 @@
+{
+  "all_format_checks_passed": true,
+  "checks": {
+    "catalytic_loader_and_order": true,
+    "catalytic_finite_labeled_scores": true,
+    "recognition_loader_and_order": true,
+    "recognition_finite_labeled_scores": true,
+    "paired_views_align_by_accession": true
+  },
+  "by_window_type": {
+    "catalytic": {
+      "matrix_accessions": 304,
+      "labeled_accessions": 212,
+      "labeled_matrix_shape": [
+        212,
+        212
+      ],
+      "standalone_cli_cohort_large_enough": true
+    },
+    "recognition": {
+      "matrix_accessions": 2,
+      "labeled_accessions": 2,
+      "labeled_matrix_shape": [
+        2,
+        2
+      ],
+      "standalone_cli_cohort_large_enough": false
+    }
+  },
+  "shared_labeled_accessions": 0,
+  "shared_matrix_shape": [
+    0,
+    0
+  ],
+  "shared_accessions": [],
+  "region_comparison_ready": false,
+  "minimum_cli_labeled_cohort": 6,
+  "readiness_reason": "Fewer than six common labeled E3s; evaluator CLI would reject this comparison.",
+  "method": "Exact read_csv/load_matrix/ACCESSION definitions compiled from evaluation/evaluate.py; accession intersection follows evaluator.main",
+  "evaluator_sha256": "3cb8679430590eca8b08154f7a44e8467341fb0065932e5d619cdaad7b5a2a77",
+  "scientific_evaluation_run": false,
+  "limitation": "Loader and accession-alignment validation only; no retrieval metrics, plotting, permutations or bootstraps."
+}

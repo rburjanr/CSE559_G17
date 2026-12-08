@@ -1,7 +1,8 @@
 # Whole-protein InterPro/Pfam annotation and Pfam-set Jaccard
 
 This directory implements accession-wise annotation and whole-protein Pfam-set
-Jaccard similarity. Catalytic/recognition windows remain future work. Existing
+Jaccard similarity. A conservative, partial catalytic/recognition window extension
+is documented in [the window README](results/windows/README.md). Existing
 alignment, evaluation, and data-prep files are not changed. Annotation uses Python
 3.11+ and its standard library. Matrix construction also uses NumPy, an existing
 project dependency; no new dependency or requirements file is needed.
@@ -310,8 +311,35 @@ unused plotting dependencies. It does not install dependencies or modify the
 evaluator. Its result and evaluator source hash are saved in the compatibility
 report.
 
-All **41 domains tests** pass. Jaccard tests cover identical, partially overlapping,
+The original **41 cohort/annotation/whole-protein tests** pass. Jaccard tests cover identical, partially overlapping,
 disjoint, one-empty and two-empty sets; self-similarity and symmetry; repeated
 hits; unintegrated Pfam hits; exclusion of general InterPro/Pfam memberships;
 invalid identifiers/filter drift; and saved output/loading. Tests also verify
 that changing a valid-looking score or shuffling the index is detected.
+
+## Evidence-supported domain windows
+
+Run `python3 -B -m domains.windows` from the repository root. This offline builder
+uses the completed normalized annotations, the mentor curation workbook, and
+the sequence-verified 677-accession cohort. It does not change the completed
+whole-protein results or any other representation's code/data.
+
+The [versioned policy](data/window_policy.json) deliberately leaves unsupported
+regions unresolved. The outputs in [results/windows/](results/windows/README.md)
+include a 1,354-row audit table, coverage by class and label availability, two
+region-specific Pfam Jaccard matrix/index pairs, input/output hashes, and
+validation/evaluator-loader reports. Current coverage is 304 catalytic windows
+(212 labeled) and two recognition windows (both labeled), with no proteins
+having both. The matrices satisfy the evaluator's input format, but there is
+currently no common labeled cohort for catalytic-versus-recognition evaluation.
+
+The final review corrected MAEA's class routing to its existing mentor-supported
+IPR044063 rule (314–381), retained NFX1 at 358–409 with an explicit overlapping
+PHD-annotation flag, and left RNF212B unresolved with its available 5–43 RING
+annotations recorded as review evidence. Biological policy 1.0 and the two
+recognition windows are unchanged.
+
+See the window README for definitions, boundary/source precedence, exact
+missingness reasons, the strict Pfam-containment rule, and handoff instructions
+for ESM embedding and evaluation. Run the full domains suite with
+`python3 -B -m unittest discover -s domains/tests -v`.

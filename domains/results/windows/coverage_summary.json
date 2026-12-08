@@ -1,0 +1,88 @@
+{
+  "total_proteins": 677,
+  "audit_rows": 1354,
+  "labeled_total": 374,
+  "by_window_type": {
+    "catalytic": {
+      "mapped": 304,
+      "unresolved": 373,
+      "mapped_labeled": 212,
+      "unresolved_labeled": 162,
+      "matrix_shape": [
+        304,
+        304
+      ],
+      "mapped_zero_pfam": 62,
+      "mapped_with_pfam": 242,
+      "pfam_set_memberships": 242,
+      "mapped_with_partial_pfam_hits": 37,
+      "partial_pfam_hit_occurrences": 37,
+      "mapped_annotation_ambiguity": 1,
+      "annotation_ambiguity_accessions": [
+        "Q12986"
+      ],
+      "status_counts": {
+        "conflicting_evidence": 6,
+        "definition_unresolved": 324,
+        "mapped": 304,
+        "mentor_marker_missing": 29,
+        "multiple_candidates": 13,
+        "no_matching_annotation": 1
+      },
+      "unresolved_reasons": {
+        "atypical_region_not_defined": 10,
+        "mentor_domain_conflict": 6,
+        "mentor_marker_missing": 29,
+        "mentor_record_missing": 4,
+        "mixed_catalytic_mechanisms": 4,
+        "multiple_domain_occurrences": 13,
+        "no_matching_annotation": 1,
+        "rbr_scope_not_defined": 14,
+        "receptor_catalytic_region_not_defined": 292
+      },
+      "unresolved_labeled_reasons": {
+        "atypical_region_not_defined": 1,
+        "mentor_domain_conflict": 5,
+        "mentor_marker_missing": 12,
+        "mentor_record_missing": 2,
+        "mixed_catalytic_mechanisms": 1,
+        "multiple_domain_occurrences": 8,
+        "rbr_scope_not_defined": 11,
+        "receptor_catalytic_region_not_defined": 122
+      }
+    },
+    "recognition": {
+      "mapped": 2,
+      "unresolved": 675,
+      "mapped_labeled": 2,
+      "unresolved_labeled": 372,
+      "matrix_shape": [
+        2,
+        2
+      ],
+      "mapped_zero_pfam": 0,
+      "mapped_with_pfam": 2,
+      "pfam_set_memberships": 2,
+      "mapped_with_partial_pfam_hits": 0,
+      "partial_pfam_hit_occurrences": 0,
+      "mapped_annotation_ambiguity": 0,
+      "annotation_ambiguity_accessions": [],
+      "status_counts": {
+        "definition_unresolved": 675,
+        "mapped": 2
+      },
+      "unresolved_reasons": {
+        "recognition_role_not_defined": 675
+      },
+      "unresolved_labeled_reasons": {
+        "recognition_role_not_defined": 372
+      }
+    }
+  },
+  "both_windows": 0,
+  "both_windows_labeled": 0,
+  "both_window_accessions": [],
+  "neither_window": 371,
+  "coverage_denominator": "All 677 sequence-bearing unique cohort accessions, including unresolved slots",
+  "region_comparison_ready": false
+}

@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "scope": "Conservative, evidence-supported regions; unresolved proteins retain empty coordinates",
+  "coordinate_system": "1-based inclusive",
+  "boundary_policy": "Use one actual continuous annotation occurrence, without padding, trimming, concatenation or enclosing-span inference. Prefer a unique native Pfam boundary; otherwise use the first mentor-listed InterPro identity. Distinct occurrences or competing preferred boundaries remain unresolved.",
+  "pfam_membership": "All fragments of an actual normalized native-Pfam type=domain occurrence must be fully contained in the window. Repeated IDs count once. General InterPro signature memberships are never hits.",
+  "definitions": {
+    "ring": {"sheet": "RING", "column": "N", "category_column": "G", "category": "Category 1", "role": "catalytic", "description": "Mentor-confirmed RING E3 and its explicitly listed RING annotations"},
+    "degenerate_ring": {"sheet": "Degenerate RING (others)", "column": "J", "category_column": "G", "category": "Category 1", "role": "catalytic", "description": "Mentor-confirmed degenerate RING E3 and its explicitly listed RING annotations"},
+    "ubox": {"sheet": "Degenerate RING (U-box)", "column": "J", "category_column": "G", "category": "Category 1", "role": "catalytic", "description": "Mentor-confirmed U-box E3 and its explicitly listed U-box annotation"},
+    "hect": {"sheet": "HECT", "column": "L", "category_column": "G", "category": "Category 1", "marker": "Yes", "interpro_ids": ["IPR000569"], "pfam_ids": ["PF00632"], "role": "catalytic", "description": "Mentor HECT catalytic-domain presence (IPR035983) supported by the observed normalized HECT domain / Pfam HECT ubiquitin-transferase hit. The normalized native-domain boundary is used, not an inferred superfamily span."},
+    "atypical_a20": {"sheet": "Atypical", "column": "J", "category_column": "F", "category": "Category 1", "marker": "A20-type zinc finger", "interpro_ids": ["IPR002653"], "role": "catalytic", "description": "Mentor's proposed-or-shown A20 catalytic-domain identity; not a claim of independently verified catalytic activity"},
+    "atypical_ubc": {"sheet": "Atypical", "column": "J", "category_column": "F", "category": "Category 1", "marker": "UBC domain", "interpro_ids": ["IPR000608"], "role": "catalytic", "description": "Mentor's proposed-or-shown UBC domain, supported by the normalized UBC catalytic core"},
+    "ubr12_recognition": {"sheet": "RING", "column": "R", "category_column": "G", "category": "Category 1", "genes": ["UBR1", "UBR2"], "required_terms": ["N-recognin", "UBR-box"], "interpro_ids": ["IPR003126"], "pfam_ids": ["PF02207"], "role": "recognition", "description": "Only the UBR1/UBR2 UBR-box recognition region named in mentor N-recognin/UBR-box evidence and observed as a native domain hit. No transfer to other UBR proteins or to the separate N-domain.", "functional_support": {"url": "https://pubmed.ncbi.nlm.nih.gov/20835242/", "title": "Structural basis of substrate recognition and specificity in the N-end rule pathway", "pmid": "20835242", "accessed": "2026-12-08", "summary": "Human UBR1 and UBR2 UBR-box structures support recognition of type-1 N-degrons. This supports domain function only; all window coordinates come from the frozen cohort annotations."}}
+  },
+  "unresolved_policy": [
+    "No general recognition-domain assignment from receptor status, architecture, or non-catalytic sequence",
+    "No RBR family-to-TRIAD substitution or RING subdomain surrogate for the complete RBR region",
+    "No automatic choice between mixed catalytic mechanisms or mentor RING/PHD and RING/U-box conflicts",
+    "No transfer of historical manual or predicted ranges without sequence/isoform verification",
+    "No coordinate transfer to a sequence with a different SHA256"
+  ]
+}

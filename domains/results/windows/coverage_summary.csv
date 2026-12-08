@@ -1,0 +1,67 @@
+window_type,E3-ome class,total,mapped,unresolved,mapped_fraction,labeled_total,mapped_labeled,mapped_zero_pfam,mapped_annotation_ambiguity
+catalytic,ALL,677,304,373,0.44903988183161003,374,212,62,1
+catalytic,APC substrate receptor,2,0,2,0.0,2,0,0,0
+catalytic,Atypical (RING-Cys-Relay),1,0,1,0.0,1,0,0,0
+catalytic,Atypical E3 (A20-type zinc finger),2,1,1,0.5,1,0,0,0
+catalytic,Atypical E3 (E2/E3 hybrid),2,2,0,1.0,2,2,0,0
+catalytic,"Atypical E3 (SIM and PLRP motif), SUMO E3",1,0,1,0.0,0,0,0,0
+catalytic,"Atypical E3 (catalytic site formed from multiple interfaces), Ubl E3",5,0,5,0.0,0,0,0,0
+catalytic,"Atypical E3 (interinal repeat region IR1-M-IR2), SUMO E3",1,0,1,0.0,0,0,0,0
+catalytic,"Atypical E3, SUMO E3",2,0,2,0.0,0,0,0,0
+catalytic,CRL1 substrate receptor (F-box protein),72,0,72,0.0,51,0,0,0
+catalytic,"CRL1 substrate receptor (F-box protein), CRL4 substrate receptor (DDB1-binding protein)",1,0,1,0.0,1,0,0,0
+catalytic,CRL2 substrate receptor (BC-CUL2-box),17,0,17,0.0,1,0,0,0
+catalytic,"CRL2 substrate receptor (BC-CUL2-box), CRL3 substrate receptor",1,0,1,0.0,0,0,0,0
+catalytic,"CRL2 substrate receptor (BC-CUL2-box), CRL5 substrate receptor (BC-CUL5-box)",16,0,16,0.0,4,0,0,0
+catalytic,CRL3 substrate receptor (BTB protein),97,0,97,0.0,31,0,0,0
+catalytic,CRL4 substrate receptor (DDB1-binding protein),47,0,47,0.0,17,0,0,0
+catalytic,CRL5 substrate receptor (BC-box protein with CUL5 box),39,0,39,0.0,15,0,0,0
+catalytic,Degenerate RING,13,4,9,0.3076923076923077,8,2,0,0
+catalytic,"Degenerate RING (SP-RING), SUMO E3",7,0,7,0.0,2,0,0,0
+catalytic,Degenerate RING (U-box),8,7,1,0.875,6,5,2,0
+catalytic,"Degenerate RING, Ubl E3",1,1,0,1.0,1,1,0,0
+catalytic,"Degenerate RING, atypical",1,0,1,0.0,0,0,0,0
+catalytic,HECT E3 ligase,26,26,0,1.0,22,22,0,0
+catalytic,"HECT E3 ligase, Ubl E3",1,1,0,1.0,1,1,0,0
+catalytic,RING,292,258,34,0.8835616438356164,191,175,59,1
+catalytic,"RING, CRL4 substrate receptor (DDB1-binding protein)",1,1,0,1.0,1,1,0,0
+catalytic,"RING, HECT",1,0,1,0.0,0,0,0,0
+catalytic,"RING, SUMO E3",1,0,1,0.0,1,0,0,0
+catalytic,"RING, Ubl E3",3,3,0,1.0,3,3,1,0
+catalytic,"RING, atypical E3 (RZ finger)",1,0,1,0.0,1,0,0,0
+catalytic,"RING, degenerate RING (U-box)",1,0,1,0.0,0,0,0,0
+catalytic,RING-between-RING,12,0,12,0.0,9,0,0,0
+catalytic,"RING-between-RING, Ubl E3",2,0,2,0.0,2,0,0,0
+recognition,ALL,677,2,675,0.0029542097488921715,374,2,0,0
+recognition,APC substrate receptor,2,0,2,0.0,2,0,0,0
+recognition,Atypical (RING-Cys-Relay),1,0,1,0.0,1,0,0,0
+recognition,Atypical E3 (A20-type zinc finger),2,0,2,0.0,1,0,0,0
+recognition,Atypical E3 (E2/E3 hybrid),2,0,2,0.0,2,0,0,0
+recognition,"Atypical E3 (SIM and PLRP motif), SUMO E3",1,0,1,0.0,0,0,0,0
+recognition,"Atypical E3 (catalytic site formed from multiple interfaces), Ubl E3",5,0,5,0.0,0,0,0,0
+recognition,"Atypical E3 (interinal repeat region IR1-M-IR2), SUMO E3",1,0,1,0.0,0,0,0,0
+recognition,"Atypical E3, SUMO E3",2,0,2,0.0,0,0,0,0
+recognition,CRL1 substrate receptor (F-box protein),72,0,72,0.0,51,0,0,0
+recognition,"CRL1 substrate receptor (F-box protein), CRL4 substrate receptor (DDB1-binding protein)",1,0,1,0.0,1,0,0,0
+recognition,CRL2 substrate receptor (BC-CUL2-box),17,0,17,0.0,1,0,0,0
+recognition,"CRL2 substrate receptor (BC-CUL2-box), CRL3 substrate receptor",1,0,1,0.0,0,0,0,0
+recognition,"CRL2 substrate receptor (BC-CUL2-box), CRL5 substrate receptor (BC-CUL5-box)",16,0,16,0.0,4,0,0,0
+recognition,CRL3 substrate receptor (BTB protein),97,0,97,0.0,31,0,0,0
+recognition,CRL4 substrate receptor (DDB1-binding protein),47,0,47,0.0,17,0,0,0
+recognition,CRL5 substrate receptor (BC-box protein with CUL5 box),39,0,39,0.0,15,0,0,0
+recognition,Degenerate RING,13,0,13,0.0,8,0,0,0
+recognition,"Degenerate RING (SP-RING), SUMO E3",7,0,7,0.0,2,0,0,0
+recognition,Degenerate RING (U-box),8,0,8,0.0,6,0,0,0
+recognition,"Degenerate RING, Ubl E3",1,0,1,0.0,1,0,0,0
+recognition,"Degenerate RING, atypical",1,0,1,0.0,0,0,0,0
+recognition,HECT E3 ligase,26,0,26,0.0,22,0,0,0
+recognition,"HECT E3 ligase, Ubl E3",1,0,1,0.0,1,0,0,0
+recognition,RING,292,2,290,0.00684931506849315,191,2,0,0
+recognition,"RING, CRL4 substrate receptor (DDB1-binding protein)",1,0,1,0.0,1,0,0,0
+recognition,"RING, HECT",1,0,1,0.0,0,0,0,0
+recognition,"RING, SUMO E3",1,0,1,0.0,1,0,0,0
+recognition,"RING, Ubl E3",3,0,3,0.0,3,0,0,0
+recognition,"RING, atypical E3 (RZ finger)",1,0,1,0.0,1,0,0,0
+recognition,"RING, degenerate RING (U-box)",1,0,1,0.0,0,0,0,0
+recognition,RING-between-RING,12,0,12,0.0,9,0,0,0
+recognition,"RING-between-RING, Ubl E3",2,0,2,0.0,2,0,0,0

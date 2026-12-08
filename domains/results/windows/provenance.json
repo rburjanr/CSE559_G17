@@ -1,0 +1,101 @@
+{
+  "policy_version": "1.0",
+  "inputs": {
+    "cohort": {
+      "path": "domains/data/e3_cohort.csv",
+      "sha256": "907f827eeb538d685445560bc003fc5108100cb8574e732716bf26e1bc9874c8"
+    },
+    "annotations": {
+      "path": "domains/results/full/annotations.csv",
+      "sha256": "0d8ceb7d3b5bedf005721185400ad45e4c10468788e9a0fb4ed5851a01fa9698"
+    },
+    "status": {
+      "path": "domains/results/full/annotation_status.csv",
+      "sha256": "ac4b33ba4d25aafebdc55bfc34db890169f297b54c921d2582600142a14166c6"
+    },
+    "coverage": {
+      "path": "domains/results/full/coverage_summary.json",
+      "sha256": "64a6885a4be72fe37bfd1e78322656aa88bdfe40a37a0d1d7fe2db4cb64d9815"
+    },
+    "mentor_workbook": {
+      "path": "alignment/data/E3ome_candidate_gene_curation.xlsx",
+      "sha256": "ecafede1bb3158b480f8ad565418ea3982b3f83c847c9dea2511acdef7b1e9af"
+    },
+    "roster": {
+      "path": "alignment/data/E3_substrate_pairs_and_e3_roster.xlsx",
+      "sha256": "cb1c8b034d34ba2264b6b85a43b3b9dc86aa39ec4c5b76e7cd2956d1896aa049"
+    },
+    "policy": {
+      "path": "domains/data/window_policy.json",
+      "sha256": "35450cd44421c0129642835724a7f2c48877d60bcadb0bfadae7c7f3798dbca9"
+    },
+    "evaluation_labels": {
+      "path": "data_prep/evaluation_ready_pairs_2994.csv",
+      "sha256": "99882d3b6da0b6da13e346a4ee21cfcb50aed4af14479dc323a97af2bbfafda7"
+    },
+    "builder": {
+      "path": "domains/windows.py",
+      "sha256": "8536d212aa72183cb8ee186b19f9ac329e426f37e02b2f39f6cdf20df70fe307"
+    },
+    "cohort_builder": {
+      "path": "domains/build_cohort.py",
+      "sha256": "e4a2b51bbc50f3581db9c43769b33def6ae53d835af716ad5854024401db752d"
+    },
+    "annotation_loader": {
+      "path": "domains/annotate.py",
+      "sha256": "1b9e2b17854493fa0ec4c34ffa68aa51e9e1c9a39aa0f4caeb4927a3deffba89"
+    },
+    "jaccard_builder": {
+      "path": "domains/jaccard.py",
+      "sha256": "e1af6b01d5ecf89d868511b1fe00ed3900070b3c2d339e71a19d10d02f63b3e0"
+    },
+    "evaluator_loader_adapter": {
+      "path": "domains/check_evaluator.py",
+      "sha256": "bb446e8d90dacb97edae23dfa7e7821fff5027938fb4add93eb32aeca7c4a057"
+    },
+    "evaluator": {
+      "path": "evaluation/evaluate.py",
+      "sha256": "3cb8679430590eca8b08154f7a44e8467341fb0065932e5d619cdaad7b5a2a77"
+    },
+    "alignment_matrix": {
+      "path": "alignment/results/sw_norm_sqrt.npy",
+      "sha256": "b32820314f0ab113213d1809be72b8da6ccf6e382278254305f47f0f7dcf02e4"
+    },
+    "alignment_index": {
+      "path": "alignment/results/e3_index.csv",
+      "sha256": "86b5a72c3950a95c7af7f11413842b3ceeb07084dc9ebe7ebd38fa072d9d3d9f"
+    }
+  },
+  "outputs": {
+    "catalytic/domain_jaccard.npy": "7c88c46e666466cf4687d79c4996b3f14b0abbbe87bd5717e4ca368f7778d435",
+    "catalytic/domain_jaccard_index.csv": "c1997069777186db46c12ae3190503ac2ac6095199b1e73a5dd6dbdd86c0e98d",
+    "catalytic/pfam_domain_sets.csv": "dd913c3dc2b10be740f0fe58ae970d7394a7b57207e726d4df413e76ed630247",
+    "coverage_summary.csv": "60b3abd4f25c3da1238f680592c8f1e285ff68f616a496286c17ae4f9d5448ed",
+    "coverage_summary.json": "8495d0228201b1de60e7d4c990eb1e9cb831502e3b51337782b9588f8da363ef",
+    "evaluator_compatibility.json": "973b23d7faad1cfbe92c48f6a1aebe4ab6a50e4a71ff1bae1e2643f76da56b4f",
+    "recognition/domain_jaccard.npy": "9a4c49583aaf7a40efd723674fe40e70c06cb4adc6d4361b70b4b376eac7b06c",
+    "recognition/domain_jaccard_index.csv": "2cbca9c5c53b587ae8634c3b1656adeb73e21748cd8f922d7155b638f34e8acf",
+    "recognition/pfam_domain_sets.csv": "db66fb58e2a37b908326cc7a458635bee9f01d40d3a749b0842a5dd63d8e90d3",
+    "validation_report.json": "9cc10139f927a78572b95405081dcf81d2d7004b559ba9bb4d498350e17cb2a2",
+    "window_audit.csv": "59a671b8cc7f0f53f5cd9a1938beb02a245990d7f2d4a229cad1bdf070e4e976"
+  },
+  "interpro_release": {
+    "interpro_version": "111.0",
+    "interpro_minor_version": "0"
+  },
+  "pfam_release": null,
+  "pfam_entry_types": [
+    "domain"
+  ],
+  "coordinate_system": "1-based inclusive",
+  "empty_set_policy": {
+    "self": 1.0,
+    "distinct_both_empty": 0.0,
+    "one_empty": 0.0
+  },
+  "missing_window_policy": "Unresolved audit slot; omit from its matrix and index, never replace with an empty set",
+  "network_requests": 0,
+  "numpy_version": "2.2.6",
+  "validation_passed": true,
+  "evaluator_format_passed": true
+}

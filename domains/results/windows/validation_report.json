@@ -1,0 +1,27 @@
+{
+  "all_checks_passed": true,
+  "checks": {
+    "audit_matches_source_mapping": true,
+    "one_slot_per_accession_and_type": true,
+    "coverage_json_matches_audit": true,
+    "coverage_csv_matches_audit": true,
+    "unresolved_slots_have_no_invented_coordinates_or_empty_sets": true,
+    "mapped_sequences_and_hashes_match_roster": true,
+    "review_annotations_are_actual_native_source_records": true,
+    "mapped_annotation_ambiguity_has_overlapping_evidence": true,
+    "catalytic_selected_boundaries_are_actual_annotation_occurrences": true,
+    "catalytic_native_pfam_sets_match_window_membership": true,
+    "catalytic_matrix_invariants": true,
+    "catalytic_matrix_independent_incidence_calculation": true,
+    "catalytic_index_unique_and_ordered": true,
+    "catalytic_index_metadata_and_pfam_counts": true,
+    "catalytic_set_audit_matches_index_and_hits": true,
+    "recognition_selected_boundaries_are_actual_annotation_occurrences": true,
+    "recognition_native_pfam_sets_match_window_membership": true,
+    "recognition_matrix_invariants": true,
+    "recognition_matrix_independent_incidence_calculation": true,
+    "recognition_index_unique_and_ordered": true,
+    "recognition_index_metadata_and_pfam_counts": true,
+    "recognition_set_audit_matches_index_and_hits": true
+  }
+}
