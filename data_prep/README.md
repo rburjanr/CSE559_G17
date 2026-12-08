@@ -19,8 +19,7 @@
 ## Follow-up check (added from the alignment arm)
 Matching the 20 plausible extras against UbiNet's organism fields: 16 have non-human substrates (viral, bacterial or yeast, e.g. HPV E7, HBV P, HIV tat), 1 is human (WWP1-EGFR, P00533), and 3 could not be verified from the provided files. This supports keeping them out of the primary evaluation set.
 
-## Running the script
-`build_e3_substrate_table.py` currently reads from hard-coded `/mnt/data/...` paths with download-style filenames; edit the `RAW`, `UBINET` and `CUR` paths at the top to point at the mentor files before running.
+
 ## Updated reproducible script and E3 protein dataset
 Run from any working directory with `python data_prep/build_e3_substrate_table.py` (requires pandas and openpyxl). The script resolves inputs relative to its own location in `alignment/data/` and writes outputs into `data_prep/`.
 
