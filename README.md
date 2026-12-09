@@ -19,13 +19,12 @@ Our main question is which E3 representation (sequence alignment, ESM-2 or ESM C
 | Sequence alignment (Smith-Waterman, BLOSUM62) similarity, controls and settings sweep | Done |
 | ESM-2 and ESM C embedding similarity matrices | Done |
 | Whole-protein Pfam domain Jaccard | Done |
-| Domain windows | Catalytic windows for 304 E3s (212 with documented substrates); recognition windows for 2 E3s (UBR1, UBR2), so no recognition-window comparison is possible |
 | Catalytic-window Smith-Waterman similarity | Done |
 | Shared representation evaluator | Done; accepts any similarity matrix and restricts every method to the same E3s |
 
 ## Results from the shared evaluator
 
-The whole-protein comparison uses **374 shared labeled E3 queries**. Precision is the fraction of the top-k neighbors that share at least one documented substrate; hit rate is the fraction of queries with at least one such neighbor. These are retrospective evaluations of documented interactions, not prospective validation.
+The whole-protein comparison uses **374 shared labeled E3 queries**. Precision is the fraction of the top-k neighbors that share at least one documented substrate; hit rate is the fraction of queries with at least one such neighbor.
 
 | k | Alignment precision / hit | ESM-2 precision / hit | Domain Jaccard precision / hit | Popularity ranking precision / hit |
 |---|---:|---:|---:|---:|
@@ -33,7 +32,7 @@ The whole-protein comparison uses **374 shared labeled E3 queries**. Precision i
 | 10 | 11.0% / 47.6% | 9.8% / 45.5% | 9.6% / 42.0% | 26.8% / 67.4% |
 | 15 | 9.7% / 51.3% | 9.1% / 51.3% | 8.5% / 48.1% | 23.6% / 70.1% |
 
-The table below compares exclusion of annotated Ensembl paralogs with alignment-score sensitivity cutoffs. Values are precision@5; all scenarios retain 374 eligible queries. Score cutoffs remove pairs at or above the given whole-protein Smith–Waterman similarity, and are not equivalent to curated paralog annotations.
+Precision@5 after excluding Ensembl paralogs or applying whole-protein alignment-score cutoffs (374 queries):
 
 | Candidate filter | Alignment | ESM-2 | Domain Jaccard | Popularity ranking |
 |---|---:|---:|---:|---:|
@@ -43,7 +42,7 @@ The table below compares exclusion of annotated Ensembl paralogs with alignment-
 | Alignment score < 0.3 | 11.7% | 10.4% | 9.6% | 29.0% |
 | Alignment score < 0.2 | 9.9% | 8.4% | 7.5% | 28.9% |
 
-The separate catalytic-region comparison intersects all four matrices and uses **212 shared labeled E3 queries**. The whole-protein columns are recalculated on this smaller cohort; they should not be compared directly with the 374-query values above.
+The catalytic-region comparison uses **212 shared labeled E3 queries** for all four matrices:
 
 | k | Whole-protein alignment precision / hit | Catalytic alignment precision / hit | Whole-protein Jaccard precision / hit | Catalytic Jaccard precision / hit |
 |---|---:|---:|---:|---:|
@@ -51,9 +50,7 @@ The separate catalytic-region comparison intersects all four matrices and uses *
 | 10 | 13.0% / 49.1% | 14.2% / 50.9% | 11.7% / 46.7% | 8.7% / 42.9% |
 | 15 | 11.1% / 55.2% | 12.0% / 57.5% | 10.5% / 53.3% | 9.2% / 53.8% |
 
-Recognition windows are available for only two labeled E3s, with no overlap with the catalytic windows, so a joint recognition/catalytic retrieval comparison is not possible. Catalytic Jaccard scores are binary in this dataset and have many ties; see the [window documentation](domains/results/windows/README.md).
-
-The [whole-protein results](evaluation/results_comparison/summary.csv) and [catalytic results](evaluation/results_catalytic/summary.csv) include all scenarios, query counts, controls and intervals. The [Ensembl paralog list](evaluation/data/ensembl_human_paralogs.csv) is mapped at gene level to project roster accessions and is incomplete wherever BioMart lacks a mapping; see the [evaluation guide](evaluation/README.md) for provenance and limitations.
+See the [whole-protein results](evaluation/results_comparison/summary.csv), [catalytic results](evaluation/results_catalytic/summary.csv), and [Ensembl paralog list](evaluation/data/ensembl_human_paralogs.csv).
 
 ## Reproduce the main comparison
 
@@ -77,17 +74,6 @@ Smith-Waterman is included by default from `alignment/results/`. Use a new
 `--out` folder so the committed results are not overwritten. See the
 [evaluation guide](evaluation/README.md) for the matrix input format and the
 optional curated paralog filter (`--paralogs`).
-
-Reproduce the catalytic comparison on its shared cohort:
-
-```
-python3 evaluation/evaluate.py \
-  --matrix "Catalytic alignment" alignment/results/windows/sw_catalytic_norm_sqrt.npy alignment/results/windows/sw_catalytic_index.csv \
-  --matrix "Whole-protein Jaccard" domains/results/whole_protein/domain_jaccard.npy domains/results/whole_protein/domain_jaccard_index.csv \
-  --matrix "Catalytic Jaccard" domains/results/windows/catalytic/domain_jaccard.npy domains/results/windows/catalytic/domain_jaccard_index.csv \
-  --paralogs evaluation/data/ensembl_human_paralogs.csv \
-  --out evaluation/results_catalytic
-```
 
 Other steps:
 - Whole-protein alignment: `python alignment/src/evaluate_sw.py` (see `alignment/README.md`).
