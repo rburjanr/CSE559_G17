@@ -6,8 +6,9 @@ Each model gives one cosine-similarity matrix for `evaluation/evaluate.py`.
 ## Dependencies
 
 Python 3.12; `pip install torch transformers pandas openpyxl`. ESM C also needs
-`pip install esm==3.5.1`. Model weights download from HuggingFace on the first
-run.
+`pip install esm==3.5.1` (with `transformers` 5.16 or newer and `torch` 2.11 or
+newer). Model weights download from HuggingFace on the first run (about 2.3 GB
+for ESM C).
 
 ## Run
 
@@ -17,6 +18,11 @@ From the repository root:
 python esm2/src/embed.py --model esm2
 python esm2/src/embed.py --model esmc
 ```
+Each command takes about 2 hours on a CPU-only machine (678 sequences). Add
+`--limit N` to embed only the first N sequences as a quick test. The outputs
+below are already in the repository; if you recompute them, write them
+somewhere else or restore the committed files (`git checkout -- esm2/results`)
+before committing.
 
 ## Settings
 
