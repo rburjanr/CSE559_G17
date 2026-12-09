@@ -1,0 +1,411 @@
+scenario,k,method,class,queries,precision_at_5,hit_at_5,substrate_jaccard_at_5,same_class_at_5,precision_at_10,hit_at_10,substrate_jaccard_at_10,same_class_at_10,precision_at_15,hit_at_15,substrate_jaccard_at_15,same_class_at_15
+All candidates,5,Smith-Waterman,RING,178,0.14382022471910114,0.3539325842696629,0.02211326648758476,0.9247191011235955,,,,,,,,
+All candidates,5,Smith-Waterman,CRL4,1,0.2,1.0,0.005555555555555555,0.0,,,,,,,,
+All candidates,5,Smith-Waterman,Degenerate RING,8,0.1,0.375,0.00562092261146883,0.4,,,,,,,,
+All candidates,5,Smith-Waterman,HECT,23,0.42608695652173917,0.6956521739130435,0.022453762136529866,1.0,,,,,,,,
+All candidates,5,Smith-Waterman,Atypical,2,0.4,0.5,0.11182058682058682,0.2,,,,,,,,
+All candidates,5,Catalytic alignment,RING,178,0.15842696629213485,0.4044943820224719,0.019558048317557003,0.9853932584269663,,,,,,,,
+All candidates,5,Catalytic alignment,CRL4,1,0.4,1.0,0.010509209100758397,0.0,,,,,,,,
+All candidates,5,Catalytic alignment,Degenerate RING,8,0.125,0.25,0.007035714285714286,0.475,,,,,,,,
+All candidates,5,Catalytic alignment,HECT,23,0.391304347826087,0.5652173913043478,0.02050117455930734,1.0,,,,,,,,
+All candidates,5,Catalytic alignment,Atypical,2,0.0,0.0,0.0,0.2,,,,,,,,
+All candidates,5,Whole-protein Jaccard,RING,178,0.1314606741573034,0.37640449438202245,0.02288225240248952,0.9820224719101124,,,,,,,,
+All candidates,5,Whole-protein Jaccard,CRL4,1,0.2,1.0,0.006896551724137931,0.0,,,,,,,,
+All candidates,5,Whole-protein Jaccard,Degenerate RING,8,0.125,0.375,0.008217377860235003,0.35,,,,,,,,
+All candidates,5,Whole-protein Jaccard,HECT,23,0.3391304347826087,0.4782608695652174,0.018424319050737686,0.9739130434782608,,,,,,,,
+All candidates,5,Whole-protein Jaccard,Atypical,2,0.4,0.5,0.11182058682058682,0.2,,,,,,,,
+All candidates,5,Catalytic Jaccard,RING,178,0.08539325842696631,0.2752808988764045,0.008956911852320257,0.9842696629213482,,,,,,,,
+All candidates,5,Catalytic Jaccard,CRL4,1,0.0,0.0,0.0,0.0,,,,,,,,
+All candidates,5,Catalytic Jaccard,Degenerate RING,8,0.125,0.375,0.008217377860235003,0.35,,,,,,,,
+All candidates,5,Catalytic Jaccard,HECT,23,0.017391304347826087,0.08695652173913043,0.001158232359230221,1.0,,,,,,,,
+All candidates,5,Catalytic Jaccard,Atypical,2,0.1,0.5,0.0037037037037037034,0.2,,,,,,,,
+All candidates,5,Popularity ranking,RING,178,0.27303370786516856,0.5674157303370787,0.00438766178276619,0.19999999999999996,,,,,,,,
+All candidates,5,Popularity ranking,CRL4,1,0.6,1.0,0.009607003166325201,0.0,,,,,,,,
+All candidates,5,Popularity ranking,Degenerate RING,8,0.3,0.5,0.0068434035048896055,0.17500000000000002,,,,,,,,
+All candidates,5,Popularity ranking,HECT,23,0.5130434782608695,0.782608695652174,0.014330488252371432,0.5739130434782608,,,,,,,,
+All candidates,5,Popularity ranking,Atypical,2,0.1,0.5,0.001176470588235294,0.0,,,,,,,,
+All candidates,10,Smith-Waterman,RING,178,,,,,0.10561797752808989,0.4606741573033708,0.014134208916557426,0.9112359550561797,,,,
+All candidates,10,Smith-Waterman,CRL4,1,,,,,0.1,1.0,0.0027777777777777775,0.0,,,,
+All candidates,10,Smith-Waterman,Degenerate RING,8,,,,,0.1125,0.375,0.004815610593711866,0.3125,,,,
+All candidates,10,Smith-Waterman,HECT,23,,,,,0.31739130434782614,0.7391304347826086,0.014153446320123891,1.0,,,,
+All candidates,10,Smith-Waterman,Atypical,2,,,,,0.2,0.5,0.05591029341029341,0.1,,,,
+All candidates,10,Catalytic alignment,RING,178,,,,,0.11685393258426967,0.4943820224719101,0.01427624229693919,0.9893258426966292,,,,
+All candidates,10,Catalytic alignment,CRL4,1,,,,,0.3,1.0,0.008032382328156975,0.0,,,,
+All candidates,10,Catalytic alignment,Degenerate RING,8,,,,,0.125,0.25,0.005970750277766728,0.2375,,,,
+All candidates,10,Catalytic alignment,HECT,23,,,,,0.34782608695652173,0.7391304347826086,0.014608687175837586,1.0,,,,
+All candidates,10,Catalytic alignment,Atypical,2,,,,,0.0,0.0,0.0,0.1,,,,
+All candidates,10,Whole-protein Jaccard,RING,178,,,,,0.09494382022471909,0.43258426966292135,0.014411350534316875,0.9898876404494383,,,,
+All candidates,10,Whole-protein Jaccard,CRL4,1,,,,,0.1,1.0,0.0034482758620689655,0.0,,,,
+All candidates,10,Whole-protein Jaccard,Degenerate RING,8,,,,,0.125,0.5,0.006993249577253835,0.175,,,,
+All candidates,10,Whole-protein Jaccard,HECT,23,,,,,0.2782608695652174,0.6956521739130435,0.01316092490522954,0.9782608695652174,,,,
+All candidates,10,Whole-protein Jaccard,Atypical,2,,,,,0.2,0.5,0.05591029341029341,0.1,,,,
+All candidates,10,Catalytic Jaccard,RING,178,,,,,0.08820224719101123,0.42134831460674155,0.009177941325903018,0.9921348314606743,,,,
+All candidates,10,Catalytic Jaccard,CRL4,1,,,,,0.1,1.0,0.0034482758620689655,0.0,,,,
+All candidates,10,Catalytic Jaccard,Degenerate RING,8,,,,,0.125,0.5,0.006993249577253835,0.175,,,,
+All candidates,10,Catalytic Jaccard,HECT,23,,,,,0.05652173913043478,0.43478260869565216,0.0022980720629988964,1.0,,,,
+All candidates,10,Catalytic Jaccard,Atypical,2,,,,,0.15,0.5,0.05412457912457912,0.1,,,,
+All candidates,10,Popularity ranking,RING,178,,,,,0.23426966292134832,0.6573033707865169,0.004581221035625435,0.39775280898876403,,,,
+All candidates,10,Popularity ranking,CRL4,1,,,,,0.8,1.0,0.01183513131308769,0.0,,,,
+All candidates,10,Popularity ranking,Degenerate RING,8,,,,,0.23750000000000002,0.5,0.0061613344339744025,0.08750000000000001,,,,
+All candidates,10,Popularity ranking,HECT,23,,,,,0.45217391304347826,0.8260869565217391,0.011714319979196112,0.5,,,,
+All candidates,10,Popularity ranking,Atypical,2,,,,,0.05,0.5,0.000588235294117647,0.0,,,,
+All candidates,15,Smith-Waterman,RING,178,,,,,,,,,0.08913857677902622,0.5337078651685393,0.011166176056569834,0.9176029962546816
+All candidates,15,Smith-Waterman,CRL4,1,,,,,,,,,0.13333333333333333,1.0,0.00462962962962963,0.0
+All candidates,15,Smith-Waterman,Degenerate RING,8,,,,,,,,,0.10833333333333334,0.375,0.004663422069100281,0.2416666666666667
+All candidates,15,Smith-Waterman,HECT,23,,,,,,,,,0.27536231884057966,0.7391304347826086,0.010659565391231465,1.0
+All candidates,15,Smith-Waterman,Atypical,2,,,,,,,,,0.13333333333333333,0.5,0.03727352894019561,0.06666666666666667
+All candidates,15,Catalytic alignment,RING,178,,,,,,,,,0.099625468164794,0.5617977528089888,0.011522075350996508,0.9891385767790264
+All candidates,15,Catalytic alignment,CRL4,1,,,,,,,,,0.26666666666666666,1.0,0.006688254885437984,0.0
+All candidates,15,Catalytic alignment,Degenerate RING,8,,,,,,,,,0.1,0.375,0.005485441784459041,0.19166666666666668
+All candidates,15,Catalytic alignment,HECT,23,,,,,,,,,0.2898550724637682,0.782608695652174,0.010957896822408353,1.0
+All candidates,15,Catalytic alignment,Atypical,2,,,,,,,,,0.0,0.0,0.0,0.06666666666666667
+All candidates,15,Whole-protein Jaccard,RING,178,,,,,,,,,0.0850187265917603,0.5056179775280899,0.011594251869551842,0.9932584269662921
+All candidates,15,Whole-protein Jaccard,CRL4,1,,,,,,,,,0.06666666666666667,1.0,0.0022988505747126436,0.0
+All candidates,15,Whole-protein Jaccard,Degenerate RING,8,,,,,,,,,0.125,0.5,0.0070281194149135464,0.11666666666666667
+All candidates,15,Whole-protein Jaccard,HECT,23,,,,,,,,,0.2492753623188406,0.7391304347826086,0.010188119599310723,0.9536231884057971
+All candidates,15,Whole-protein Jaccard,Atypical,2,,,,,,,,,0.13333333333333333,0.5,0.03727352894019561,0.06666666666666667
+All candidates,15,Catalytic Jaccard,RING,178,,,,,,,,,0.08202247191011235,0.5112359550561798,0.008882994078464171,0.9947565543071161
+All candidates,15,Catalytic Jaccard,CRL4,1,,,,,,,,,0.06666666666666667,1.0,0.0022988505747126436,0.0
+All candidates,15,Catalytic Jaccard,Degenerate RING,8,,,,,,,,,0.125,0.5,0.0070281194149135464,0.11666666666666667
+All candidates,15,Catalytic Jaccard,HECT,23,,,,,,,,,0.15942028985507245,0.7391304347826086,0.005487038888378415,1.0
+All candidates,15,Catalytic Jaccard,Atypical,2,,,,,,,,,0.1,0.5,0.036083052749719416,0.06666666666666667
+All candidates,15,Popularity ranking,RING,178,,,,,,,,,0.21235955056179773,0.6910112359550562,0.005103952378749923,0.46666666666666673
+All candidates,15,Popularity ranking,CRL4,1,,,,,,,,,0.8,1.0,0.0161493519719218,0.0
+All candidates,15,Popularity ranking,Degenerate RING,8,,,,,,,,,0.2333333333333333,0.625,0.006425615939692992,0.058333333333333334
+All candidates,15,Popularity ranking,HECT,23,,,,,,,,,0.39999999999999997,0.8695652173913043,0.010995778798404693,0.44637681159420295
+All candidates,15,Popularity ranking,Atypical,2,,,,,,,,,0.03333333333333333,0.5,0.000392156862745098,0.0
+Within class,5,Smith-Waterman,RING,178,0.14606741573033707,0.3539325842696629,0.022211463069588346,1.0,,,,,,,,
+Within class,5,Smith-Waterman,Degenerate RING,8,0.1,0.375,0.004140254586683158,1.0,,,,,,,,
+Within class,5,Smith-Waterman,HECT,23,0.42608695652173917,0.6956521739130435,0.022453762136529866,1.0,,,,,,,,
+Within class,5,Catalytic alignment,RING,178,0.1550561797752809,0.39325842696629215,0.019509308979946117,1.0,,,,,,,,
+Within class,5,Catalytic alignment,Degenerate RING,8,0.05,0.25,0.001020408163265306,1.0,,,,,,,,
+Within class,5,Catalytic alignment,HECT,23,0.391304347826087,0.5652173913043478,0.02050117455930734,1.0,,,,,,,,
+Within class,5,Whole-protein Jaccard,RING,178,0.1314606741573034,0.3707865168539326,0.023030773647485,1.0,,,,,,,,
+Within class,5,Whole-protein Jaccard,Degenerate RING,8,0.125,0.375,0.007522933415790558,1.0,,,,,,,,
+Within class,5,Whole-protein Jaccard,HECT,23,0.3391304347826087,0.4782608695652174,0.018424319050737686,1.0,,,,,,,,
+Within class,5,Catalytic Jaccard,RING,178,0.08651685393258428,0.2808988764044944,0.00917565781641686,1.0,,,,,,,,
+Within class,5,Catalytic Jaccard,Degenerate RING,8,0.125,0.375,0.007522933415790558,1.0,,,,,,,,
+Within class,5,Catalytic Jaccard,HECT,23,0.017391304347826087,0.08695652173913043,0.001158232359230221,1.0,,,,,,,,
+Within class,5,Popularity ranking,RING,178,0.18988764044943818,0.4943820224719101,0.004583958507230041,1.0,,,,,,,,
+Within class,5,Popularity ranking,Degenerate RING,8,0.15000000000000002,0.5,0.0077754586683158105,1.0,,,,,,,,
+Within class,5,Popularity ranking,HECT,23,0.4434782608695652,0.6521739130434783,0.013880944552325667,1.0,,,,,,,,
+Within class,10,Smith-Waterman,RING,178,,,,,0.10730337078651685,0.4606741573033708,0.01433044065677233,1.0,,,,
+Within class,10,Smith-Waterman,HECT,23,,,,,0.31739130434782614,0.7391304347826086,0.014153446320123891,1.0,,,,
+Within class,10,Catalytic alignment,RING,178,,,,,0.1157303370786517,0.48314606741573035,0.014347446529887425,1.0,,,,
+Within class,10,Catalytic alignment,HECT,23,,,,,0.34782608695652173,0.7391304347826086,0.014608687175837586,1.0,,,,
+Within class,10,Whole-protein Jaccard,RING,178,,,,,0.09438202247191012,0.42696629213483145,0.014391978198013118,1.0,,,,
+Within class,10,Whole-protein Jaccard,HECT,23,,,,,0.2782608695652174,0.6956521739130435,0.01316092490522954,1.0,,,,
+Within class,10,Catalytic Jaccard,RING,178,,,,,0.08764044943820226,0.42134831460674155,0.009158568989599259,1.0,,,,
+Within class,10,Catalytic Jaccard,HECT,23,,,,,0.05652173913043478,0.43478260869565216,0.0022980720629988964,1.0,,,,
+Within class,10,Popularity ranking,RING,178,,,,,0.16067415730337078,0.6235955056179775,0.00587456055042482,1.0,,,,
+Within class,10,Popularity ranking,HECT,23,,,,,0.38260869565217387,0.7391304347826086,0.014214283836255092,1.0,,,,
+Within class,15,Smith-Waterman,RING,178,,,,,,,,,0.09288389513108614,0.5337078651685393,0.011331972369966817,1.0
+Within class,15,Smith-Waterman,HECT,23,,,,,,,,,0.27536231884057966,0.7391304347826086,0.010659565391231465,1.0
+Within class,15,Catalytic alignment,RING,178,,,,,,,,,0.09775280898876404,0.5561797752808989,0.011465235103578619,1.0
+Within class,15,Catalytic alignment,HECT,23,,,,,,,,,0.2898550724637682,0.782608695652174,0.010957896822408353,1.0
+Within class,15,Whole-protein Jaccard,RING,178,,,,,,,,,0.08539325842696628,0.5056179775280899,0.011623471810143343,1.0
+Within class,15,Whole-protein Jaccard,HECT,23,,,,,,,,,0.2579710144927536,0.7391304347826086,0.010309244240440756,1.0
+Within class,15,Catalytic Jaccard,RING,178,,,,,,,,,0.08239700374531835,0.5112359550561798,0.008912214019055675,1.0
+Within class,15,Catalytic Jaccard,HECT,23,,,,,,,,,0.15942028985507245,0.7391304347826086,0.005487038888378415,1.0
+Within class,15,Popularity ranking,RING,178,,,,,,,,,0.14494382022471908,0.6685393258426966,0.006080786197849934,1.0
+Within class,15,Popularity ranking,HECT,23,,,,,,,,,0.2782608695652174,0.7391304347826086,0.010281874737629228,1.0
+Exclude annotated paralogs,5,Smith-Waterman,RING,178,0.06629213483146068,0.2247191011235955,0.004582437494229395,0.8921348314606742,,,,,,,,
+Exclude annotated paralogs,5,Smith-Waterman,CRL4,1,0.2,1.0,0.005555555555555555,0.0,,,,,,,,
+Exclude annotated paralogs,5,Smith-Waterman,Degenerate RING,8,0.1,0.375,0.00562092261146883,0.19999999999999998,,,,,,,,
+Exclude annotated paralogs,5,Smith-Waterman,HECT,23,0.10434782608695654,0.34782608695652173,0.004018417459580373,0.42608695652173917,,,,,,,,
+Exclude annotated paralogs,5,Smith-Waterman,Atypical,2,0.0,0.0,0.0,0.2,,,,,,,,
+Exclude annotated paralogs,5,Catalytic alignment,RING,178,0.0898876404494382,0.3202247191011236,0.006832075599740021,0.9752808988764046,,,,,,,,
+Exclude annotated paralogs,5,Catalytic alignment,CRL4,1,0.4,1.0,0.010509209100758397,0.0,,,,,,,,
+Exclude annotated paralogs,5,Catalytic alignment,Degenerate RING,8,0.15,0.25,0.009535714285714286,0.275,,,,,,,,
+Exclude annotated paralogs,5,Catalytic alignment,HECT,23,0.12173913043478261,0.43478260869565216,0.004442130057028305,0.45217391304347837,,,,,,,,
+Exclude annotated paralogs,5,Catalytic alignment,Atypical,2,0.0,0.0,0.0,0.2,,,,,,,,
+Exclude annotated paralogs,5,Whole-protein Jaccard,RING,178,0.058426966292134834,0.2303370786516854,0.006687703638529005,0.9775280898876404,,,,,,,,
+Exclude annotated paralogs,5,Whole-protein Jaccard,CRL4,1,0.2,1.0,0.006896551724137931,0.0,,,,,,,,
+Exclude annotated paralogs,5,Whole-protein Jaccard,Degenerate RING,8,0.125,0.375,0.008217377860235003,0.25,,,,,,,,
+Exclude annotated paralogs,5,Whole-protein Jaccard,HECT,23,0.06086956521739131,0.2608695652173913,0.0031242139182420447,0.4260869565217392,,,,,,,,
+Exclude annotated paralogs,5,Whole-protein Jaccard,Atypical,2,0.0,0.0,0.0,0.2,,,,,,,,
+Exclude annotated paralogs,5,Catalytic Jaccard,RING,178,0.05393258426966293,0.19662921348314608,0.0032868403780348947,0.9842696629213482,,,,,,,,
+Exclude annotated paralogs,5,Catalytic Jaccard,CRL4,1,0.0,0.0,0.0,0.0,,,,,,,,
+Exclude annotated paralogs,5,Catalytic Jaccard,Degenerate RING,8,0.125,0.375,0.008217377860235003,0.25,,,,,,,,
+Exclude annotated paralogs,5,Catalytic Jaccard,HECT,23,0.0782608695652174,0.30434782608695654,0.00349532216465792,0.45217391304347837,,,,,,,,
+Exclude annotated paralogs,5,Catalytic Jaccard,Atypical,2,0.0,0.0,0.0,0.2,,,,,,,,
+Exclude annotated paralogs,5,Popularity ranking,RING,178,0.2719101123595506,0.5674157303370787,0.004347533371851262,0.19999999999999996,,,,,,,,
+Exclude annotated paralogs,5,Popularity ranking,CRL4,1,0.6,1.0,0.009607003166325201,0.0,,,,,,,,
+Exclude annotated paralogs,5,Popularity ranking,Degenerate RING,8,0.3,0.5,0.0068434035048896055,0.17500000000000002,,,,,,,,
+Exclude annotated paralogs,5,Popularity ranking,HECT,23,0.45217391304347826,0.7391304347826086,0.009383626497124806,0.05217391304347826,,,,,,,,
+Exclude annotated paralogs,5,Popularity ranking,Atypical,2,0.1,0.5,0.001176470588235294,0.0,,,,,,,,
+Exclude annotated paralogs,10,Smith-Waterman,RING,178,,,,,0.06573033707865168,0.39325842696629215,0.005175273662763912,0.898314606741573,,,,
+Exclude annotated paralogs,10,Smith-Waterman,CRL4,1,,,,,0.1,1.0,0.0027777777777777775,0.0,,,,
+Exclude annotated paralogs,10,Smith-Waterman,Degenerate RING,8,,,,,0.125,0.375,0.0063781105937118655,0.225,,,,
+Exclude annotated paralogs,10,Smith-Waterman,HECT,23,,,,,0.09130434782608696,0.43478260869565216,0.003163407821092759,0.26086956521739135,,,,
+Exclude annotated paralogs,10,Smith-Waterman,Atypical,2,,,,,0.0,0.0,0.0,0.1,,,,
+Exclude annotated paralogs,10,Catalytic alignment,RING,178,,,,,0.07808988764044944,0.4157303370786517,0.006012672932405372,0.9786516853932585,,,,
+Exclude annotated paralogs,10,Catalytic alignment,CRL4,1,,,,,0.3,1.0,0.008032382328156975,0.0,,,,
+Exclude annotated paralogs,10,Catalytic alignment,Degenerate RING,8,,,,,0.125,0.25,0.005970750277766728,0.1375,,,,
+Exclude annotated paralogs,10,Catalytic alignment,HECT,23,,,,,0.10434782608695654,0.4782608695652174,0.0034793245397775835,0.26956521739130446,,,,
+Exclude annotated paralogs,10,Catalytic alignment,Atypical,2,,,,,0.0,0.0,0.0,0.1,,,,
+Exclude annotated paralogs,10,Whole-protein Jaccard,RING,178,,,,,0.06292134831460673,0.3539325842696629,0.0058718297344259275,0.9752808988764046,,,,
+Exclude annotated paralogs,10,Whole-protein Jaccard,CRL4,1,,,,,0.1,1.0,0.0034482758620689655,0.0,,,,
+Exclude annotated paralogs,10,Whole-protein Jaccard,Degenerate RING,8,,,,,0.125,0.5,0.006993249577253835,0.125,,,,
+Exclude annotated paralogs,10,Whole-protein Jaccard,HECT,23,,,,,0.1,0.6086956521739131,0.003534324504226282,0.26086956521739135,,,,
+Exclude annotated paralogs,10,Whole-protein Jaccard,Atypical,2,,,,,0.0,0.0,0.0,0.1,,,,
+Exclude annotated paralogs,10,Catalytic Jaccard,RING,178,,,,,0.06910112359550562,0.3707865168539326,0.004685524107352855,0.9921348314606743,,,,
+Exclude annotated paralogs,10,Catalytic Jaccard,CRL4,1,,,,,0.1,1.0,0.0034482758620689655,0.0,,,,
+Exclude annotated paralogs,10,Catalytic Jaccard,Degenerate RING,8,,,,,0.125,0.5,0.006993249577253835,0.125,,,,
+Exclude annotated paralogs,10,Catalytic Jaccard,HECT,23,,,,,0.10869565217391307,0.6086956521739131,0.0059500810688237595,0.26956521739130446,,,,
+Exclude annotated paralogs,10,Catalytic Jaccard,Atypical,2,,,,,0.0,0.0,0.0,0.1,,,,
+Exclude annotated paralogs,10,Popularity ranking,RING,178,,,,,0.2314606741573034,0.6573033707865169,0.0043549630836889515,0.3938202247191011,,,,
+Exclude annotated paralogs,10,Popularity ranking,CRL4,1,,,,,0.8,1.0,0.01183513131308769,0.0,,,,
+Exclude annotated paralogs,10,Popularity ranking,Degenerate RING,8,,,,,0.23750000000000002,0.5,0.0061613344339744025,0.08750000000000001,,,,
+Exclude annotated paralogs,10,Popularity ranking,HECT,23,,,,,0.3565217391304348,0.8695652173913043,0.007994269941062572,0.043478260869565216,,,,
+Exclude annotated paralogs,10,Popularity ranking,Atypical,2,,,,,0.05,0.5,0.000588235294117647,0.0,,,,
+Exclude annotated paralogs,15,Smith-Waterman,RING,178,,,,,,,,,0.06067415730337079,0.46629213483146065,0.004948162587637044,0.9063670411985018
+Exclude annotated paralogs,15,Smith-Waterman,CRL4,1,,,,,,,,,0.13333333333333333,1.0,0.00462962962962963,0.0
+Exclude annotated paralogs,15,Smith-Waterman,Degenerate RING,8,,,,,,,,,0.10833333333333334,0.375,0.004663422069100281,0.175
+Exclude annotated paralogs,15,Smith-Waterman,HECT,23,,,,,,,,,0.09855072463768115,0.5217391304347826,0.002880355979830634,0.20289855072463772
+Exclude annotated paralogs,15,Smith-Waterman,Atypical,2,,,,,,,,,0.0,0.0,0.0,0.06666666666666667
+Exclude annotated paralogs,15,Catalytic alignment,RING,178,,,,,,,,,0.07378277153558052,0.4943820224719101,0.005651267636790186,0.9812734082397004
+Exclude annotated paralogs,15,Catalytic alignment,CRL4,1,,,,,,,,,0.26666666666666666,1.0,0.006688254885437984,0.0
+Exclude annotated paralogs,15,Catalytic alignment,Degenerate RING,8,,,,,,,,,0.10833333333333334,0.375,0.006126467425484682,0.125
+Exclude annotated paralogs,15,Catalytic alignment,HECT,23,,,,,,,,,0.11304347826086956,0.5652173913043478,0.003304604339194277,0.20869565217391312
+Exclude annotated paralogs,15,Catalytic alignment,Atypical,2,,,,,,,,,0.0,0.0,0.0,0.06666666666666667
+Exclude annotated paralogs,15,Whole-protein Jaccard,RING,178,,,,,,,,,0.06104868913857678,0.42134831460674155,0.004966854700265481,0.9835205992509363
+Exclude annotated paralogs,15,Whole-protein Jaccard,CRL4,1,,,,,,,,,0.06666666666666667,1.0,0.0022988505747126436,0.0
+Exclude annotated paralogs,15,Whole-protein Jaccard,Degenerate RING,8,,,,,,,,,0.125,0.5,0.0070281194149135464,0.08333333333333334
+Exclude annotated paralogs,15,Whole-protein Jaccard,HECT,23,,,,,,,,,0.13913043478260873,0.6521739130434783,0.005580514649603513,0.19130434782608702
+Exclude annotated paralogs,15,Whole-protein Jaccard,Atypical,2,,,,,,,,,0.0,0.0,0.0,0.06666666666666667
+Exclude annotated paralogs,15,Catalytic Jaccard,RING,178,,,,,,,,,0.0655430711610487,0.42696629213483145,0.004279381509219086,0.9928838951310862
+Exclude annotated paralogs,15,Catalytic Jaccard,CRL4,1,,,,,,,,,0.06666666666666667,1.0,0.0022988505747126436,0.0
+Exclude annotated paralogs,15,Catalytic Jaccard,Degenerate RING,8,,,,,,,,,0.125,0.5,0.0070281194149135464,0.08333333333333334
+Exclude annotated paralogs,15,Catalytic Jaccard,HECT,23,,,,,,,,,0.13623188405797101,0.6521739130434783,0.005504236998955155,0.20869565217391312
+Exclude annotated paralogs,15,Catalytic Jaccard,Atypical,2,,,,,,,,,0.0,0.0,0.0,0.06666666666666667
+Exclude annotated paralogs,15,Popularity ranking,RING,178,,,,,,,,,0.20936329588014982,0.6797752808988764,0.004585638556857386,0.46666666666666673
+Exclude annotated paralogs,15,Popularity ranking,CRL4,1,,,,,,,,,0.8,1.0,0.0161493519719218,0.0
+Exclude annotated paralogs,15,Popularity ranking,Degenerate RING,8,,,,,,,,,0.2333333333333333,0.625,0.006425615939692992,0.058333333333333334
+Exclude annotated paralogs,15,Popularity ranking,HECT,23,,,,,,,,,0.3159420289855072,0.8695652173913043,0.00747164358951829,0.04057971014492754
+Exclude annotated paralogs,15,Popularity ranking,Atypical,2,,,,,,,,,0.03333333333333333,0.5,0.000392156862745098,0.0
+Alignment score below 0.5,5,Smith-Waterman,RING,178,0.13033707865168542,0.33707865168539325,0.014925033218752614,0.9224719101123595,,,,,,,,
+Alignment score below 0.5,5,Smith-Waterman,CRL4,1,0.2,1.0,0.005555555555555555,0.0,,,,,,,,
+Alignment score below 0.5,5,Smith-Waterman,Degenerate RING,8,0.1,0.375,0.00562092261146883,0.4,,,,,,,,
+Alignment score below 0.5,5,Smith-Waterman,HECT,23,0.42608695652173917,0.6956521739130435,0.02035975420317313,1.0,,,,,,,,
+Alignment score below 0.5,5,Smith-Waterman,Atypical,2,0.4,0.5,0.11182058682058682,0.2,,,,,,,,
+Alignment score below 0.5,5,Catalytic alignment,RING,178,0.14606741573033707,0.398876404494382,0.013199835476796732,0.9853932584269663,,,,,,,,
+Alignment score below 0.5,5,Catalytic alignment,CRL4,1,0.4,1.0,0.010509209100758397,0.0,,,,,,,,
+Alignment score below 0.5,5,Catalytic alignment,Degenerate RING,8,0.125,0.25,0.007035714285714286,0.475,,,,,,,,
+Alignment score below 0.5,5,Catalytic alignment,HECT,23,0.3826086956521739,0.6086956521739131,0.01884931907178284,1.0,,,,,,,,
+Alignment score below 0.5,5,Catalytic alignment,Atypical,2,0.0,0.0,0.0,0.2,,,,,,,,
+Alignment score below 0.5,5,Whole-protein Jaccard,RING,178,0.11910112359550562,0.3539325842696629,0.015813183191087144,0.9808988764044944,,,,,,,,
+Alignment score below 0.5,5,Whole-protein Jaccard,CRL4,1,0.2,1.0,0.006896551724137931,0.0,,,,,,,,
+Alignment score below 0.5,5,Whole-protein Jaccard,Degenerate RING,8,0.125,0.375,0.008217377860235003,0.35,,,,,,,,
+Alignment score below 0.5,5,Whole-protein Jaccard,HECT,23,0.33043478260869563,0.4782608695652174,0.01672757068225199,0.9739130434782608,,,,,,,,
+Alignment score below 0.5,5,Whole-protein Jaccard,Atypical,2,0.4,0.5,0.11182058682058682,0.2,,,,,,,,
+Alignment score below 0.5,5,Catalytic Jaccard,RING,178,0.08089887640449439,0.2696629213483146,0.006610024764458773,0.9842696629213482,,,,,,,,
+Alignment score below 0.5,5,Catalytic Jaccard,CRL4,1,0.0,0.0,0.0,0.0,,,,,,,,
+Alignment score below 0.5,5,Catalytic Jaccard,Degenerate RING,8,0.125,0.375,0.008217377860235003,0.35,,,,,,,,
+Alignment score below 0.5,5,Catalytic Jaccard,HECT,23,0.017391304347826087,0.08695652173913043,0.001158232359230221,1.0,,,,,,,,
+Alignment score below 0.5,5,Catalytic Jaccard,Atypical,2,0.1,0.5,0.0037037037037037034,0.2,,,,,,,,
+Alignment score below 0.5,5,Popularity ranking,RING,178,0.27303370786516856,0.5674157303370787,0.00438766178276619,0.19999999999999996,,,,,,,,
+Alignment score below 0.5,5,Popularity ranking,CRL4,1,0.6,1.0,0.009607003166325201,0.0,,,,,,,,
+Alignment score below 0.5,5,Popularity ranking,Degenerate RING,8,0.3,0.5,0.0068434035048896055,0.17500000000000002,,,,,,,,
+Alignment score below 0.5,5,Popularity ranking,HECT,23,0.4956521739130435,0.782608695652174,0.012697680427522586,0.5478260869565217,,,,,,,,
+Alignment score below 0.5,5,Popularity ranking,Atypical,2,0.1,0.5,0.001176470588235294,0.0,,,,,,,,
+Alignment score below 0.5,10,Smith-Waterman,RING,178,,,,,0.09775280898876404,0.4550561797752809,0.010591636374284202,0.9112359550561797,,,,
+Alignment score below 0.5,10,Smith-Waterman,CRL4,1,,,,,0.1,1.0,0.0027777777777777775,0.0,,,,
+Alignment score below 0.5,10,Smith-Waterman,Degenerate RING,8,,,,,0.1125,0.375,0.004815610593711866,0.3125,,,,
+Alignment score below 0.5,10,Smith-Waterman,HECT,23,,,,,0.29130434782608694,0.7391304347826086,0.011880418226672839,1.0,,,,
+Alignment score below 0.5,10,Smith-Waterman,Atypical,2,,,,,0.2,0.5,0.05591029341029341,0.1,,,,
+Alignment score below 0.5,10,Catalytic alignment,RING,178,,,,,0.10955056179775281,0.47752808988764045,0.010648530975803913,0.9893258426966292,,,,
+Alignment score below 0.5,10,Catalytic alignment,CRL4,1,,,,,0.3,1.0,0.008032382328156975,0.0,,,,
+Alignment score below 0.5,10,Catalytic alignment,Degenerate RING,8,,,,,0.125,0.25,0.005970750277766728,0.2375,,,,
+Alignment score below 0.5,10,Catalytic alignment,HECT,23,,,,,0.32173913043478264,0.7391304347826086,0.012335659082386536,1.0,,,,
+Alignment score below 0.5,10,Catalytic alignment,Atypical,2,,,,,0.0,0.0,0.0,0.1,,,,
+Alignment score below 0.5,10,Whole-protein Jaccard,RING,178,,,,,0.08876404494382023,0.42696629213483145,0.010830977039081173,0.9898876404494383,,,,
+Alignment score below 0.5,10,Whole-protein Jaccard,CRL4,1,,,,,0.1,1.0,0.0034482758620689655,0.0,,,,
+Alignment score below 0.5,10,Whole-protein Jaccard,Degenerate RING,8,,,,,0.125,0.5,0.006993249577253835,0.175,,,,
+Alignment score below 0.5,10,Whole-protein Jaccard,HECT,23,,,,,0.2478260869565217,0.6956521739130435,0.010910591421992005,0.9782608695652174,,,,
+Alignment score below 0.5,10,Whole-protein Jaccard,Atypical,2,,,,,0.2,0.5,0.05591029341029341,0.1,,,,
+Alignment score below 0.5,10,Catalytic Jaccard,RING,178,,,,,0.08483146067415731,0.42134831460674155,0.0075570502957677576,0.9921348314606743,,,,
+Alignment score below 0.5,10,Catalytic Jaccard,CRL4,1,,,,,0.1,1.0,0.0034482758620689655,0.0,,,,
+Alignment score below 0.5,10,Catalytic Jaccard,Degenerate RING,8,,,,,0.125,0.5,0.006993249577253835,0.175,,,,
+Alignment score below 0.5,10,Catalytic Jaccard,HECT,23,,,,,0.06086956521739132,0.4782608695652174,0.0024067677151728096,1.0,,,,
+Alignment score below 0.5,10,Catalytic Jaccard,Atypical,2,,,,,0.15,0.5,0.05412457912457912,0.1,,,,
+Alignment score below 0.5,10,Popularity ranking,RING,178,,,,,0.23426966292134832,0.6573033707865169,0.004504054081501398,0.397191011235955,,,,
+Alignment score below 0.5,10,Popularity ranking,CRL4,1,,,,,0.8,1.0,0.01183513131308769,0.0,,,,
+Alignment score below 0.5,10,Popularity ranking,Degenerate RING,8,,,,,0.23750000000000002,0.5,0.0061613344339744025,0.08750000000000001,,,,
+Alignment score below 0.5,10,Popularity ranking,HECT,23,,,,,0.44347826086956527,0.8260869565217391,0.010956568857290993,0.5,,,,
+Alignment score below 0.5,10,Popularity ranking,Atypical,2,,,,,0.05,0.5,0.000588235294117647,0.0,,,,
+Alignment score below 0.5,15,Smith-Waterman,RING,178,,,,,,,,,0.08352059925093633,0.5224719101123596,0.00871447610694209,0.9168539325842696
+Alignment score below 0.5,15,Smith-Waterman,CRL4,1,,,,,,,,,0.13333333333333333,1.0,0.00462962962962963,0.0
+Alignment score below 0.5,15,Smith-Waterman,Degenerate RING,8,,,,,,,,,0.10833333333333334,0.375,0.004663422069100281,0.2416666666666667
+Alignment score below 0.5,15,Smith-Waterman,HECT,23,,,,,,,,,0.2550724637681159,0.7391304347826086,0.00907925153589233,1.0
+Alignment score below 0.5,15,Smith-Waterman,Atypical,2,,,,,,,,,0.13333333333333333,0.5,0.03727352894019561,0.06666666666666667
+Alignment score below 0.5,15,Catalytic alignment,RING,178,,,,,,,,,0.09438202247191009,0.5561797752808989,0.009123139767762831,0.9891385767790264
+Alignment score below 0.5,15,Catalytic alignment,CRL4,1,,,,,,,,,0.26666666666666666,1.0,0.006688254885437984,0.0
+Alignment score below 0.5,15,Catalytic alignment,Degenerate RING,8,,,,,,,,,0.1,0.375,0.005485441784459041,0.19166666666666668
+Alignment score below 0.5,15,Catalytic alignment,HECT,23,,,,,,,,,0.26666666666666666,0.782608695652174,0.009305119198953278,1.0
+Alignment score below 0.5,15,Catalytic alignment,Atypical,2,,,,,,,,,0.0,0.0,0.0,0.06666666666666667
+Alignment score below 0.5,15,Whole-protein Jaccard,RING,178,,,,,,,,,0.08052434456928838,0.5056179775280899,0.009249257012584245,0.9932584269662921
+Alignment score below 0.5,15,Whole-protein Jaccard,CRL4,1,,,,,,,,,0.06666666666666667,1.0,0.0022988505747126436,0.0
+Alignment score below 0.5,15,Whole-protein Jaccard,Degenerate RING,8,,,,,,,,,0.125,0.5,0.0070281194149135464,0.11666666666666667
+Alignment score below 0.5,15,Whole-protein Jaccard,HECT,23,,,,,,,,,0.22608695652173913,0.7391304347826086,0.008535341975855648,0.9536231884057971
+Alignment score below 0.5,15,Whole-protein Jaccard,Atypical,2,,,,,,,,,0.13333333333333333,0.5,0.03727352894019561,0.06666666666666667
+Alignment score below 0.5,15,Catalytic Jaccard,RING,178,,,,,,,,,0.07865168539325842,0.5112359550561798,0.007365090357576476,0.9947565543071161
+Alignment score below 0.5,15,Catalytic Jaccard,CRL4,1,,,,,,,,,0.06666666666666667,1.0,0.0022988505747126436,0.0
+Alignment score below 0.5,15,Catalytic Jaccard,Degenerate RING,8,,,,,,,,,0.125,0.5,0.0070281194149135464,0.11666666666666667
+Alignment score below 0.5,15,Catalytic Jaccard,HECT,23,,,,,,,,,0.16231884057971016,0.782608695652174,0.0053932356433926,1.0
+Alignment score below 0.5,15,Catalytic Jaccard,Atypical,2,,,,,,,,,0.1,0.5,0.036083052749719416,0.06666666666666667
+Alignment score below 0.5,15,Popularity ranking,RING,178,,,,,,,,,0.21161048689138579,0.6853932584269663,0.0047184618127472915,0.46666666666666673
+Alignment score below 0.5,15,Popularity ranking,CRL4,1,,,,,,,,,0.8,1.0,0.0161493519719218,0.0
+Alignment score below 0.5,15,Popularity ranking,Degenerate RING,8,,,,,,,,,0.2333333333333333,0.625,0.006425615939692992,0.058333333333333334
+Alignment score below 0.5,15,Popularity ranking,HECT,23,,,,,,,,,0.39710144927536223,0.8695652173913043,0.010369343302051177,0.4347826086956523
+Alignment score below 0.5,15,Popularity ranking,Atypical,2,,,,,,,,,0.03333333333333333,0.5,0.000392156862745098,0.0
+Alignment score below 0.3,5,Smith-Waterman,RING,178,0.10674157303370786,0.29213483146067415,0.011556115417368513,0.9179775280898876,,,,,,,,
+Alignment score below 0.3,5,Smith-Waterman,CRL4,1,0.2,1.0,0.005555555555555555,0.0,,,,,,,,
+Alignment score below 0.3,5,Smith-Waterman,Degenerate RING,8,0.1,0.375,0.00562092261146883,0.25000000000000006,,,,,,,,
+Alignment score below 0.3,5,Smith-Waterman,HECT,23,0.42608695652173917,0.6956521739130435,0.0185166787162694,1.0,,,,,,,,
+Alignment score below 0.3,5,Smith-Waterman,Atypical,2,0.4,0.5,0.11182058682058682,0.2,,,,,,,,
+Alignment score below 0.3,5,Catalytic alignment,RING,178,0.12359550561797752,0.3651685393258427,0.009678340539689429,0.9853932584269663,,,,,,,,
+Alignment score below 0.3,5,Catalytic alignment,CRL4,1,0.4,1.0,0.010509209100758397,0.0,,,,,,,,
+Alignment score below 0.3,5,Catalytic alignment,Degenerate RING,8,0.125,0.25,0.007035714285714286,0.325,,,,,,,,
+Alignment score below 0.3,5,Catalytic alignment,HECT,23,0.3652173913043478,0.6086956521739131,0.016737517829546814,1.0,,,,,,,,
+Alignment score below 0.3,5,Catalytic alignment,Atypical,2,0.0,0.0,0.0,0.2,,,,,,,,
+Alignment score below 0.3,5,Whole-protein Jaccard,RING,178,0.09887640449438204,0.3089887640449438,0.012717510870813695,0.9797752808988762,,,,,,,,
+Alignment score below 0.3,5,Whole-protein Jaccard,CRL4,1,0.2,1.0,0.006896551724137931,0.0,,,,,,,,
+Alignment score below 0.3,5,Whole-protein Jaccard,Degenerate RING,8,0.125,0.375,0.008217377860235003,0.3,,,,,,,,
+Alignment score below 0.3,5,Whole-protein Jaccard,HECT,23,0.33043478260869563,0.4782608695652174,0.015296158291329803,0.9739130434782608,,,,,,,,
+Alignment score below 0.3,5,Whole-protein Jaccard,Atypical,2,0.4,0.5,0.11182058682058682,0.2,,,,,,,,
+Alignment score below 0.3,5,Catalytic Jaccard,RING,178,0.07191011235955057,0.2640449438202247,0.005154159462536188,0.9842696629213482,,,,,,,,
+Alignment score below 0.3,5,Catalytic Jaccard,CRL4,1,0.0,0.0,0.0,0.0,,,,,,,,
+Alignment score below 0.3,5,Catalytic Jaccard,Degenerate RING,8,0.125,0.375,0.008217377860235003,0.3,,,,,,,,
+Alignment score below 0.3,5,Catalytic Jaccard,HECT,23,0.017391304347826087,0.08695652173913043,0.001158232359230221,1.0,,,,,,,,
+Alignment score below 0.3,5,Catalytic Jaccard,Atypical,2,0.1,0.5,0.0037037037037037034,0.2,,,,,,,,
+Alignment score below 0.3,5,Popularity ranking,RING,178,0.27303370786516856,0.5674157303370787,0.00438766178276619,0.19999999999999996,,,,,,,,
+Alignment score below 0.3,5,Popularity ranking,CRL4,1,0.6,1.0,0.009607003166325201,0.0,,,,,,,,
+Alignment score below 0.3,5,Popularity ranking,Degenerate RING,8,0.3,0.5,0.0068434035048896055,0.17500000000000002,,,,,,,,
+Alignment score below 0.3,5,Popularity ranking,HECT,23,0.4956521739130435,0.782608695652174,0.011785509594403136,0.5391304347826087,,,,,,,,
+Alignment score below 0.3,5,Popularity ranking,Atypical,2,0.1,0.5,0.001176470588235294,0.0,,,,,,,,
+Alignment score below 0.3,10,Smith-Waterman,RING,178,,,,,0.08539325842696628,0.4044943820224719,0.008659050132768182,0.9106741573033708,,,,
+Alignment score below 0.3,10,Smith-Waterman,CRL4,1,,,,,0.1,1.0,0.0027777777777777775,0.0,,,,
+Alignment score below 0.3,10,Smith-Waterman,Degenerate RING,8,,,,,0.1125,0.375,0.004815610593711866,0.23750000000000002,,,,
+Alignment score below 0.3,10,Smith-Waterman,HECT,23,,,,,0.2869565217391304,0.7391304347826086,0.010871268423694144,1.0,,,,
+Alignment score below 0.3,10,Smith-Waterman,Atypical,2,,,,,0.2,0.5,0.05591029341029341,0.1,,,,
+Alignment score below 0.3,10,Catalytic alignment,RING,178,,,,,0.09943820224719101,0.4550561797752809,0.009006876722179563,0.9893258426966292,,,,
+Alignment score below 0.3,10,Catalytic alignment,CRL4,1,,,,,0.3,1.0,0.008032382328156975,0.0,,,,
+Alignment score below 0.3,10,Catalytic alignment,Degenerate RING,8,,,,,0.125,0.25,0.005970750277766728,0.1625,,,,
+Alignment score below 0.3,10,Catalytic alignment,HECT,23,,,,,0.3130434782608696,0.7391304347826086,0.011279758461268522,1.0,,,,
+Alignment score below 0.3,10,Catalytic alignment,Atypical,2,,,,,0.0,0.0,0.0,0.1,,,,
+Alignment score below 0.3,10,Whole-protein Jaccard,RING,178,,,,,0.07752808988764044,0.398876404494382,0.009300560092249317,0.9898876404494383,,,,
+Alignment score below 0.3,10,Whole-protein Jaccard,CRL4,1,,,,,0.1,1.0,0.0034482758620689655,0.0,,,,
+Alignment score below 0.3,10,Whole-protein Jaccard,Degenerate RING,8,,,,,0.125,0.5,0.006993249577253835,0.15,,,,
+Alignment score below 0.3,10,Whole-protein Jaccard,HECT,23,,,,,0.2391304347826087,0.6956521739130435,0.009854690800873991,0.9782608695652174,,,,
+Alignment score below 0.3,10,Whole-protein Jaccard,Atypical,2,,,,,0.2,0.5,0.05591029341029341,0.1,,,,
+Alignment score below 0.3,10,Catalytic Jaccard,RING,178,,,,,0.07865168539325842,0.4044943820224719,0.006832787565946036,0.9921348314606743,,,,
+Alignment score below 0.3,10,Catalytic Jaccard,CRL4,1,,,,,0.1,1.0,0.0034482758620689655,0.0,,,,
+Alignment score below 0.3,10,Catalytic Jaccard,Degenerate RING,8,,,,,0.125,0.5,0.006993249577253835,0.15,,,,
+Alignment score below 0.3,10,Catalytic Jaccard,HECT,23,,,,,0.06086956521739132,0.4782608695652174,0.0024067677151728096,1.0,,,,
+Alignment score below 0.3,10,Catalytic Jaccard,Atypical,2,,,,,0.15,0.5,0.05412457912457912,0.1,,,,
+Alignment score below 0.3,10,Popularity ranking,RING,178,,,,,0.23314606741573032,0.6573033707865169,0.00442189393583368,0.396067415730337,,,,
+Alignment score below 0.3,10,Popularity ranking,CRL4,1,,,,,0.8,1.0,0.01183513131308769,0.0,,,,
+Alignment score below 0.3,10,Popularity ranking,Degenerate RING,8,,,,,0.23750000000000002,0.5,0.0061613344339744025,0.08750000000000001,,,,
+Alignment score below 0.3,10,Popularity ranking,HECT,23,,,,,0.44347826086956527,0.8260869565217391,0.010116447606346337,0.491304347826087,,,,
+Alignment score below 0.3,10,Popularity ranking,Atypical,2,,,,,0.05,0.5,0.000588235294117647,0.0,,,,
+Alignment score below 0.3,15,Smith-Waterman,RING,178,,,,,,,,,0.07565543071161049,0.4887640449438202,0.007560292520213556,0.9146067415730338
+Alignment score below 0.3,15,Smith-Waterman,CRL4,1,,,,,,,,,0.13333333333333333,1.0,0.00462962962962963,0.0
+Alignment score below 0.3,15,Smith-Waterman,Degenerate RING,8,,,,,,,,,0.10833333333333334,0.375,0.004663422069100281,0.19166666666666668
+Alignment score below 0.3,15,Smith-Waterman,HECT,23,,,,,,,,,0.24927536231884054,0.7391304347826086,0.008375317788480323,1.0
+Alignment score below 0.3,15,Smith-Waterman,Atypical,2,,,,,,,,,0.13333333333333333,0.5,0.03727352894019561,0.06666666666666667
+Alignment score below 0.3,15,Catalytic alignment,RING,178,,,,,,,,,0.08838951310861422,0.5224719101123596,0.007990103842631397,0.9891385767790264
+Alignment score below 0.3,15,Catalytic alignment,CRL4,1,,,,,,,,,0.26666666666666666,1.0,0.006688254885437984,0.0
+Alignment score below 0.3,15,Catalytic alignment,Degenerate RING,8,,,,,,,,,0.10833333333333334,0.375,0.006126467425484682,0.14166666666666666
+Alignment score below 0.3,15,Catalytic alignment,HECT,23,,,,,,,,,0.2608695652173913,0.782608695652174,0.00860118545154127,1.0
+Alignment score below 0.3,15,Catalytic alignment,Atypical,2,,,,,,,,,0.0,0.0,0.0,0.06666666666666667
+Alignment score below 0.3,15,Whole-protein Jaccard,RING,178,,,,,,,,,0.07228464419475655,0.47752808988764045,0.008005453308145706,0.9932584269662921
+Alignment score below 0.3,15,Whole-protein Jaccard,CRL4,1,,,,,,,,,0.06666666666666667,1.0,0.0022988505747126436,0.0
+Alignment score below 0.3,15,Whole-protein Jaccard,Degenerate RING,8,,,,,,,,,0.125,0.5,0.0070281194149135464,0.1
+Alignment score below 0.3,15,Whole-protein Jaccard,HECT,23,,,,,,,,,0.22028985507246376,0.7391304347826086,0.007831408228443639,0.9536231884057971
+Alignment score below 0.3,15,Whole-protein Jaccard,Atypical,2,,,,,,,,,0.13333333333333333,0.5,0.03727352894019561,0.06666666666666667
+Alignment score below 0.3,15,Catalytic Jaccard,RING,178,,,,,,,,,0.07340823970037454,0.4943820224719101,0.00672230080752288,0.9947565543071161
+Alignment score below 0.3,15,Catalytic Jaccard,CRL4,1,,,,,,,,,0.06666666666666667,1.0,0.0022988505747126436,0.0
+Alignment score below 0.3,15,Catalytic Jaccard,Degenerate RING,8,,,,,,,,,0.125,0.5,0.0070281194149135464,0.1
+Alignment score below 0.3,15,Catalytic Jaccard,HECT,23,,,,,,,,,0.16231884057971016,0.782608695652174,0.0048634912738827205,1.0
+Alignment score below 0.3,15,Catalytic Jaccard,Atypical,2,,,,,,,,,0.1,0.5,0.036083052749719416,0.06666666666666667
+Alignment score below 0.3,15,Popularity ranking,RING,178,,,,,,,,,0.21086142322097376,0.6853932584269663,0.004663688382302146,0.46666666666666673
+Alignment score below 0.3,15,Popularity ranking,CRL4,1,,,,,,,,,0.8,1.0,0.0161493519719218,0.0
+Alignment score below 0.3,15,Popularity ranking,Degenerate RING,8,,,,,,,,,0.2333333333333333,0.625,0.006425615939692992,0.058333333333333334
+Alignment score below 0.3,15,Popularity ranking,HECT,23,,,,,,,,,0.39420289855072455,0.8695652173913043,0.009699916110884855,0.42898550724637685
+Alignment score below 0.3,15,Popularity ranking,Atypical,2,,,,,,,,,0.03333333333333333,0.5,0.000392156862745098,0.0
+Alignment score below 0.2,5,Smith-Waterman,RING,178,0.09887640449438204,0.29213483146067415,0.00993676485810589,0.9157303370786517,,,,,,,,
+Alignment score below 0.2,5,Smith-Waterman,CRL4,1,0.2,1.0,0.005555555555555555,0.0,,,,,,,,
+Alignment score below 0.2,5,Smith-Waterman,Degenerate RING,8,0.1,0.375,0.00562092261146883,0.25000000000000006,,,,,,,,
+Alignment score below 0.2,5,Smith-Waterman,HECT,23,0.2086956521739131,0.6521739130434783,0.006657032006847264,1.0,,,,,,,,
+Alignment score below 0.2,5,Smith-Waterman,Atypical,2,0.4,0.5,0.11182058682058682,0.2,,,,,,,,
+Alignment score below 0.2,5,Catalytic alignment,RING,178,0.11685393258426967,0.3595505617977528,0.009130360422040087,0.9842696629213482,,,,,,,,
+Alignment score below 0.2,5,Catalytic alignment,CRL4,1,0.4,1.0,0.010509209100758397,0.0,,,,,,,,
+Alignment score below 0.2,5,Catalytic alignment,Degenerate RING,8,0.125,0.25,0.007035714285714286,0.325,,,,,,,,
+Alignment score below 0.2,5,Catalytic alignment,HECT,23,0.21739130434782608,0.6521739130434783,0.006501655143178955,1.0,,,,,,,,
+Alignment score below 0.2,5,Catalytic alignment,Atypical,2,0.0,0.0,0.0,0.2,,,,,,,,
+Alignment score below 0.2,5,Whole-protein Jaccard,RING,178,0.08651685393258428,0.3089887640449438,0.011292620421741516,0.9797752808988762,,,,,,,,
+Alignment score below 0.2,5,Whole-protein Jaccard,CRL4,1,0.2,1.0,0.006896551724137931,0.0,,,,,,,,
+Alignment score below 0.2,5,Whole-protein Jaccard,Degenerate RING,8,0.125,0.375,0.008217377860235003,0.3,,,,,,,,
+Alignment score below 0.2,5,Whole-protein Jaccard,HECT,23,0.08695652173913043,0.391304347826087,0.0027394337573652576,0.9739130434782608,,,,,,,,
+Alignment score below 0.2,5,Whole-protein Jaccard,Atypical,2,0.4,0.5,0.11182058682058682,0.2,,,,,,,,
+Alignment score below 0.2,5,Catalytic Jaccard,RING,178,0.0696629213483146,0.25842696629213485,0.004751011682129004,0.9842696629213482,,,,,,,,
+Alignment score below 0.2,5,Catalytic Jaccard,CRL4,1,0.0,0.0,0.0,0.0,,,,,,,,
+Alignment score below 0.2,5,Catalytic Jaccard,Degenerate RING,8,0.125,0.375,0.008217377860235003,0.3,,,,,,,,
+Alignment score below 0.2,5,Catalytic Jaccard,HECT,23,0.017391304347826087,0.08695652173913043,0.001158232359230221,1.0,,,,,,,,
+Alignment score below 0.2,5,Catalytic Jaccard,Atypical,2,0.1,0.5,0.0037037037037037034,0.2,,,,,,,,
+Alignment score below 0.2,5,Popularity ranking,RING,178,0.2719101123595506,0.5674157303370787,0.004347533371851262,0.19999999999999996,,,,,,,,
+Alignment score below 0.2,5,Popularity ranking,CRL4,1,0.6,1.0,0.009607003166325201,0.0,,,,,,,,
+Alignment score below 0.2,5,Popularity ranking,Degenerate RING,8,0.3,0.5,0.0068434035048896055,0.17500000000000002,,,,,,,,
+Alignment score below 0.2,5,Popularity ranking,HECT,23,0.4695652173913043,0.782608695652174,0.009348267920113165,0.417391304347826,,,,,,,,
+Alignment score below 0.2,5,Popularity ranking,Atypical,2,0.1,0.5,0.001176470588235294,0.0,,,,,,,,
+Alignment score below 0.2,10,Smith-Waterman,RING,178,,,,,0.07977528089887641,0.398876404494382,0.007676406941404911,0.9101123595505618,,,,
+Alignment score below 0.2,10,Smith-Waterman,CRL4,1,,,,,0.1,1.0,0.0027777777777777775,0.0,,,,
+Alignment score below 0.2,10,Smith-Waterman,Degenerate RING,8,,,,,0.1125,0.375,0.004815610593711866,0.23750000000000002,,,,
+Alignment score below 0.2,10,Smith-Waterman,HECT,23,,,,,0.20869565217391303,0.7391304347826086,0.00551748741251819,1.0,,,,
+Alignment score below 0.2,10,Smith-Waterman,Atypical,2,,,,,0.2,0.5,0.05591029341029341,0.1,,,,
+Alignment score below 0.2,10,Catalytic alignment,RING,178,,,,,0.09662921348314607,0.449438202247191,0.008170300727445288,0.9887640449438202,,,,
+Alignment score below 0.2,10,Catalytic alignment,CRL4,1,,,,,0.3,1.0,0.008032382328156975,0.0,,,,
+Alignment score below 0.2,10,Catalytic alignment,Degenerate RING,8,,,,,0.125,0.25,0.005970750277766728,0.1625,,,,
+Alignment score below 0.2,10,Catalytic alignment,HECT,23,,,,,0.2217391304347826,0.782608695652174,0.005676564534353215,1.0,,,,
+Alignment score below 0.2,10,Catalytic alignment,Atypical,2,,,,,0.0,0.0,0.0,0.1,,,,
+Alignment score below 0.2,10,Whole-protein Jaccard,RING,178,,,,,0.07134831460674157,0.398876404494382,0.008447665429510982,0.9898876404494383,,,,
+Alignment score below 0.2,10,Whole-protein Jaccard,CRL4,1,,,,,0.1,1.0,0.0034482758620689655,0.0,,,,
+Alignment score below 0.2,10,Whole-protein Jaccard,Degenerate RING,8,,,,,0.125,0.5,0.006993249577253835,0.15,,,,
+Alignment score below 0.2,10,Whole-protein Jaccard,HECT,23,,,,,0.15217391304347827,0.6956521739130435,0.004313084663456713,0.9782608695652174,,,,
+Alignment score below 0.2,10,Whole-protein Jaccard,Atypical,2,,,,,0.2,0.5,0.05591029341029341,0.1,,,,
+Alignment score below 0.2,10,Catalytic Jaccard,RING,178,,,,,0.07640449438202249,0.398876404494382,0.00663005612542759,0.9921348314606743,,,,
+Alignment score below 0.2,10,Catalytic Jaccard,CRL4,1,,,,,0.1,1.0,0.0034482758620689655,0.0,,,,
+Alignment score below 0.2,10,Catalytic Jaccard,Degenerate RING,8,,,,,0.125,0.5,0.006993249577253835,0.15,,,,
+Alignment score below 0.2,10,Catalytic Jaccard,HECT,23,,,,,0.06086956521739132,0.4782608695652174,0.0024067677151728096,1.0,,,,
+Alignment score below 0.2,10,Catalytic Jaccard,Atypical,2,,,,,0.15,0.5,0.05412457912457912,0.1,,,,
+Alignment score below 0.2,10,Popularity ranking,RING,178,,,,,0.23314606741573032,0.6573033707865169,0.0044166138817659266,0.395505617977528,,,,
+Alignment score below 0.2,10,Popularity ranking,CRL4,1,,,,,0.8,1.0,0.01183513131308769,0.0,,,,
+Alignment score below 0.2,10,Popularity ranking,Degenerate RING,8,,,,,0.23750000000000002,0.5,0.0061613344339744025,0.08750000000000001,,,,
+Alignment score below 0.2,10,Popularity ranking,HECT,23,,,,,0.3869565217391305,0.8260869565217391,0.007440951664511121,0.40869565217391296,,,,
+Alignment score below 0.2,10,Popularity ranking,Atypical,2,,,,,0.05,0.5,0.000588235294117647,0.0,,,,
+Alignment score below 0.2,15,Smith-Waterman,RING,178,,,,,,,,,0.07340823970037454,0.4887640449438202,0.00699953969761413,0.9138576779026218
+Alignment score below 0.2,15,Smith-Waterman,CRL4,1,,,,,,,,,0.13333333333333333,1.0,0.00462962962962963,0.0
+Alignment score below 0.2,15,Smith-Waterman,Degenerate RING,8,,,,,,,,,0.10833333333333334,0.375,0.004663422069100281,0.19166666666666668
+Alignment score below 0.2,15,Smith-Waterman,HECT,23,,,,,,,,,0.1623188405797102,0.7391304347826086,0.00408745501390736,1.0
+Alignment score below 0.2,15,Smith-Waterman,Atypical,2,,,,,,,,,0.13333333333333333,0.5,0.03727352894019561,0.06666666666666667
+Alignment score below 0.2,15,Catalytic alignment,RING,178,,,,,,,,,0.08576779026217228,0.5168539325842697,0.0074959678966146515,0.9891385767790264
+Alignment score below 0.2,15,Catalytic alignment,CRL4,1,,,,,,,,,0.26666666666666666,1.0,0.006688254885437984,0.0
+Alignment score below 0.2,15,Catalytic alignment,Degenerate RING,8,,,,,,,,,0.10833333333333334,0.375,0.006126467425484682,0.14166666666666666
+Alignment score below 0.2,15,Catalytic alignment,HECT,23,,,,,,,,,0.17391304347826086,0.782608695652174,0.004313322676968307,1.0
+Alignment score below 0.2,15,Catalytic alignment,Atypical,2,,,,,,,,,0.0,0.0,0.0,0.06666666666666667
+Alignment score below 0.2,15,Whole-protein Jaccard,RING,178,,,,,,,,,0.06891385767790262,0.48314606741573035,0.007274084141749671,0.9932584269662921
+Alignment score below 0.2,15,Whole-protein Jaccard,CRL4,1,,,,,,,,,0.06666666666666667,1.0,0.0022988505747126436,0.0
+Alignment score below 0.2,15,Whole-protein Jaccard,Degenerate RING,8,,,,,,,,,0.125,0.5,0.0070281194149135464,0.1
+Alignment score below 0.2,15,Whole-protein Jaccard,HECT,23,,,,,,,,,0.15072463768115946,0.7391304347826086,0.003842352211515788,0.9536231884057971
+Alignment score below 0.2,15,Whole-protein Jaccard,Atypical,2,,,,,,,,,0.13333333333333333,0.5,0.03727352894019561,0.06666666666666667
+Alignment score below 0.2,15,Catalytic Jaccard,RING,178,,,,,,,,,0.07228464419475655,0.5056179775280899,0.006193426840775153,0.9943820224719101
+Alignment score below 0.2,15,Catalytic Jaccard,CRL4,1,,,,,,,,,0.06666666666666667,1.0,0.0022988505747126436,0.0
+Alignment score below 0.2,15,Catalytic Jaccard,Degenerate RING,8,,,,,,,,,0.125,0.5,0.0070281194149135464,0.1
+Alignment score below 0.2,15,Catalytic Jaccard,HECT,23,,,,,,,,,0.127536231884058,0.782608695652174,0.003071441031355352,1.0
+Alignment score below 0.2,15,Catalytic Jaccard,Atypical,2,,,,,,,,,0.1,0.5,0.036083052749719416,0.06666666666666667
+Alignment score below 0.2,15,Popularity ranking,RING,178,,,,,,,,,0.2104868913857678,0.6853932584269663,0.0046503122453305035,0.46666666666666673
+Alignment score below 0.2,15,Popularity ranking,CRL4,1,,,,,,,,,0.8,1.0,0.0161493519719218,0.0
+Alignment score below 0.2,15,Popularity ranking,Degenerate RING,8,,,,,,,,,0.2333333333333333,0.625,0.006425615939692992,0.058333333333333334
+Alignment score below 0.2,15,Popularity ranking,HECT,23,,,,,,,,,0.3594202898550724,0.8695652173913043,0.007550432217360826,0.35652173913043483
+Alignment score below 0.2,15,Popularity ranking,Atypical,2,,,,,,,,,0.03333333333333333,0.5,0.000392156862745098,0.0

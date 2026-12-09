@@ -1,0 +1,5 @@
+method,labeled_e3s,covered_labeled_e3s,shared_cohort_e3s
+Smith-Waterman,374,374,212
+Catalytic alignment,374,212,212
+Whole-protein Jaccard,374,374,212
+Catalytic Jaccard,374,212,212

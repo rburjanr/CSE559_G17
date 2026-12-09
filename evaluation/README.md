@@ -49,7 +49,15 @@ matrix as an additional input if the window scores use another representation.
 Each control uses a shared candidate mask. Queries with fewer than k
 eligible candidates are omitted from that scenario's averages. The
 alignment-score masks are sensitivity analyses. The annotated-paralog
-control requires a team-supplied annotation file.
+control uses the supplied Ensembl-derived annotation file.
 
 All metrics use documented substrate sets. The popularity ranking uses the
 full documented substrate counts available for this retrospective comparison.
+
+## Ensembl paralog data
+
+`data/ensembl_human_paralogs.csv` contains 4,768 unique, unordered pairs of project E3 roster accessions; 1,986 pairs have both accessions in the 374 labeled E3 cohort. BioMart was queried on 2026-12-09 from the human `hsapiens_gene_ensembl` dataset, with Ensembl release 116 reported by the Ensembl data API. The source attributes were `ensembl_gene_id`, `hsapiens_paralog_ensembl_gene`, `uniprotswissprot`, and `uniprotsptrembl`. Each gene-level paralog relationship was expanded across its BioMart UniProt mappings, restricted to roster accessions, stripped of self-pairs, deduplicated and sorted. Missing cross-references can leave true paralogs unfiltered; multiple accessions mapped to a gene inherit its gene-level relationships, which need not establish a direct isoform-level relationship. The result is an Ensembl-annotated control, not a complete or manually verified list of all human paralogs.
+
+Regenerate the list with `python3 evaluation/build_paralogs.py` (requires network access and curl). It uses the current BioMart dataset, so later releases or cross-reference updates may change the output. The original export is retained in the CSV for reproducibility of the reported runs.
+
+The committed runs are in `results_comparison/` (374 shared labeled E3s) and `results_catalytic/` (212 shared labeled E3s). Each includes the paralog exclusion and alignment-score cutoff scenarios. The catalytic run compares whole-protein and catalytic-window alignment and Jaccard on the same 212 E3s. Recognition-window data has no overlap with catalytic-window data and only two labeled E3s, so it cannot support the requested joint retrieval comparison.
